@@ -1,0 +1,1291 @@
+/* ==========================================================================
+   ZAIDI CLIENT CARE — PAGE STYLESHEET (client-care.css)
+   Organized by section with consistent spacing, borders, and breakpoints.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Base & Page Layout
+   -------------------------------------------------------------------------- */
+.zcc-body {
+  margin: 0;
+  background-color: #fbf9f4;
+  color: #0a2422;
+  font-family: "Poppins", "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.zaidi-client-care-page {
+  width: 100%;
+  min-height: 60vh;
+}
+
+.zaidi-client-care-page,
+.zaidi-client-care-page *,
+.zaidi-client-care-page *::before,
+.zaidi-client-care-page *::after {
+  box-sizing: border-box;
+}
+
+.zaidi-client-care-page .material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* --------------------------------------------------------------------------
+   2. Section 1: Zaidi Client Care Hero (.zaidi-client-care-hero)
+   Mobile order: 1. Content -> 2. Atelier Image -> 3. Quick Cards
+   -------------------------------------------------------------------------- */
+.zaidi-client-care-hero {
+  --zcc-hero-bg: #0a2422;
+  --zcc-hero-bar-bg: #08221e;
+  --zcc-hero-text: #fbf9f4;
+  --zcc-hero-muted: #b1ccc8;
+  --zcc-hero-gold: #d0a648;
+  --zcc-hero-on-gold: #0a2422;
+  --zcc-hero-border: #1c3532;
+  --zcc-hero-radius: 2px;
+  --zcc-hero-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  width: 100%;
+  background-color: var(--zcc-hero-bg);
+  color: var(--zcc-hero-text);
+  border-bottom: 1px solid var(--zcc-hero-border);
+  overflow-x: clip;
+}
+
+aside.zaidi-service-request__timeline-col {
+    margin-top: 130px;
+}
+
+.zaidi-client-care-hero__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 20px 36px;
+}
+
+.zaidi-client-care-hero__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.zaidi-client-care-hero__content {
+  order: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.zaidi-client-care-hero__media-col {
+  order: 2;
+  width: 100%;
+}
+
+.zaidi-client-care-hero__quick-bar {
+  order: 3;
+  background-color: var(--zcc-hero-bar-bg);
+  border-top: 1px solid var(--zcc-hero-border);
+}
+
+/* Eyebrow */
+.zaidi-client-care-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.zaidi-client-care-hero__rule {
+  display: inline-block;
+  width: 32px;
+  height: 1px;
+  background-color: var(--zcc-hero-gold);
+  flex-shrink: 0;
+}
+
+.zaidi-client-care-hero__eyebrow-text {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--zcc-hero-gold);
+}
+
+/* Heading & Description */
+.zaidi-client-care-hero__heading {
+  margin: 0;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--zcc-hero-text);
+}
+
+.zaidi-client-care-hero__description {
+  margin: 0;
+  max-width: 540px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--zcc-hero-muted);
+}
+
+/* Actions */
+.zaidi-client-care-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.zaidi-client-care-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 28px;
+  border-radius: var(--zcc-hero-radius);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 150ms var(--zcc-hero-ease),
+    color 150ms var(--zcc-hero-ease),
+    border-color 150ms var(--zcc-hero-ease);
+}
+
+.zaidi-client-care-hero__btn--primary {
+  background-color: var(--zcc-hero-gold);
+  color: var(--zcc-hero-on-gold);
+  border: 1px solid var(--zcc-hero-gold);
+}
+
+.zaidi-client-care-hero__btn--primary:hover,
+.zaidi-client-care-hero__btn--primary:focus-visible {
+  background-color: var(--zcc-hero-text);
+  border-color: var(--zcc-hero-text);
+  color: var(--zcc-hero-bg);
+}
+
+.zaidi-client-care-hero__btn--secondary {
+  background-color: transparent;
+  color: var(--zcc-hero-text);
+  border: 1px solid var(--zcc-hero-gold);
+}
+
+.zaidi-client-care-hero__btn--secondary:hover,
+.zaidi-client-care-hero__btn--secondary:focus-visible {
+  background-color: var(--zcc-hero-border);
+}
+
+/* Atelier Image Frame */
+.zaidi-client-care-hero__frame {
+  margin: 0;
+  padding: 8px;
+  border-radius: var(--zcc-hero-radius);
+  border: 1px solid var(--zcc-hero-gold);
+  background-color: var(--zcc-hero-bar-bg);
+}
+
+.zaidi-client-care-hero__image-box {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--zcc-hero-radius);
+  background-color: #132d29;
+}
+
+.zaidi-client-care-hero__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.zaidi-client-care-hero__caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 6px 4px;
+}
+
+.zaidi-client-care-hero__caption-title {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--zcc-hero-muted);
+}
+
+.zaidi-client-care-hero__caption-note {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--zcc-hero-gold);
+}
+
+/* Quick Cards Bar */
+.zaidi-client-care-hero__quick-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.zaidi-client-care-hero__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.zaidi-client-care-hero__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 0;
+  color: var(--zcc-hero-text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--zcc-hero-border);
+  transition: color 150ms var(--zcc-hero-ease);
+}
+
+.zaidi-client-care-hero__card:last-child {
+  border-bottom: 0;
+}
+
+.zaidi-client-care-hero__card-icon {
+  font-size: 22px;
+  color: var(--zcc-hero-gold);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.zaidi-client-care-hero__card-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.zaidi-client-care-hero__card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.zaidi-client-care-hero__card-title {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--zcc-hero-text);
+  transition: color 150ms var(--zcc-hero-ease);
+}
+
+.zaidi-client-care-hero__card-arrow {
+  font-size: 16px;
+  color: var(--zcc-hero-gold);
+  flex-shrink: 0;
+  transition: transform 150ms var(--zcc-hero-ease);
+}
+
+.zaidi-client-care-hero__card-sub {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--zcc-hero-muted);
+}
+
+.zaidi-client-care-hero__card:hover .zaidi-client-care-hero__card-title,
+.zaidi-client-care-hero__card:focus-visible .zaidi-client-care-hero__card-title {
+  color: var(--zcc-hero-gold);
+}
+
+.zaidi-client-care-hero__card:hover .zaidi-client-care-hero__card-arrow,
+.zaidi-client-care-hero__card:focus-visible .zaidi-client-care-hero__card-arrow {
+  transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   3. Section 2: Zaidi Care Directory (.zaidi-care-directory)
+   -------------------------------------------------------------------------- */
+.zaidi-care-directory {
+  width: 100%;
+  background-color: #fbf9f4;
+  color: #0a2422;
+  padding: 56px 20px;
+}
+
+.zaidi-care-directory__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.zaidi-care-directory__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.zaidi-care-directory__column {
+  display: flex;
+  flex-direction: column;
+}
+
+.zaidi-care-directory__heading {
+  margin: 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #0a2422;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: #0a2422;
+}
+
+.zaidi-care-directory__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.zaidi-care-directory__item {
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #e4e2dd;
+}
+
+.zaidi-care-directory__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 2px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #0a2422;
+  text-decoration: none;
+  transition:
+    color 150ms cubic-bezier(0.2, 0, 0, 1),
+    padding-inline-end 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-care-directory__link:hover,
+.zaidi-care-directory__link:focus-visible {
+  color: #d0a648;
+  padding-inline-end: 6px;
+  outline: none;
+}
+
+.zaidi-care-directory__link:focus-visible {
+  box-shadow: 0 0 0 2px #d0a648;
+  border-radius: 2px;
+}
+
+.zaidi-care-directory__label {
+  flex: 1;
+  min-width: 0;
+}
+
+.zaidi-care-directory__chevron {
+  font-size: 18px;
+  color: #414847;
+  flex-shrink: 0;
+  transition:
+    color 150ms cubic-bezier(0.2, 0, 0, 1),
+    transform 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-care-directory__link:hover .zaidi-care-directory__chevron,
+.zaidi-care-directory__link:focus-visible .zaidi-care-directory__chevron {
+  color: #d0a648;
+  transform: translateX(3px);
+}
+
+/* --------------------------------------------------------------------------
+   4. Section 3: Zaidi Warranty Service Notes (.zaidi-warranty-service-notes)
+   -------------------------------------------------------------------------- */
+.zaidi-warranty-service-notes {
+  width: 100%;
+  background-color: #fbf9f4;
+  color: #fbf9f4;
+  padding: 24px 20px 64px;
+}
+
+.zaidi-warranty-service-notes__inner {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.zaidi-warranty-service-notes__dossier {
+  background-color: #0a2422;
+  color: #fbf9f4;
+  border-radius: 2px;
+  overflow: hidden;
+  padding: 60px 60px 60px 60px;
+}
+
+/* Header */
+.zaidi-warranty-service-notes__header {
+  padding: 28px 20px;
+  border-bottom: 1px solid #1c3532;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.zaidi-warranty-service-notes__header-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 720px;
+}
+
+.zaidi-warranty-service-notes__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.zaidi-warranty-service-notes__rule {
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background-color: #d0a648;
+  flex-shrink: 0;
+}
+
+.zaidi-warranty-service-notes__eyebrow-text {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #d0a648;
+}
+
+.zaidi-warranty-service-notes__heading {
+  margin: 0;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: #fbf9f4;
+}
+
+.zaidi-warranty-service-notes__action {
+  flex-shrink: 0;
+}
+
+.zaidi-warranty-service-notes__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 2px;
+  background-color: #D0A648;
+  color: #0A2422;
+  border: 1px solid #D0A648;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 150ms cubic-bezier(0.2, 0, 0, 1),
+    color 150ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-warranty-service-notes__cta:hover,
+.zaidi-warranty-service-notes__cta:focus-visible {
+  background-color: #FBF9F4;
+  color: #0a2422;
+  border: 1px solid #FBF9F4;
+}
+
+.zaidi-warranty-service-notes__cta-arrow {
+  font-size: 16px;
+  transition: transform 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-warranty-service-notes__cta:hover .zaidi-warranty-service-notes__cta-arrow,
+.zaidi-warranty-service-notes__cta:focus-visible .zaidi-warranty-service-notes__cta-arrow {
+  transform: translateX(3px);
+}
+
+/* Pillars */
+.zaidi-warranty-service-notes__pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.zaidi-warranty-service-notes__pillar {
+  padding: 28px 20px;
+  border-bottom: 1px solid #1c3532;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.zaidi-warranty-service-notes__pillar:hover {
+  background: #0c2d2b;
+}
+
+.zaidi-warranty-service-notes__pillar:last-child {
+  border-bottom: 0;
+}
+
+.zaidi-warranty-service-notes__pillar-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.zaidi-warranty-service-notes__pillar-code {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d0a648;
+}
+
+.zaidi-warranty-service-notes__pillar-icon {
+  font-size: 20px;
+  color: #d0a648;
+  flex-shrink: 0;
+}
+
+.zaidi-warranty-service-notes__pillar-title {
+  margin: 0;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #fbf9f4;
+}
+
+.zaidi-warranty-service-notes__pillar-desc {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #b1ccc8;
+}
+
+/* Footer Strip */
+.zaidi-warranty-service-notes__footer {
+  background-color: #08221e;
+  border-top: 1px solid #1c3532;
+  padding: 14px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.zaidi-warranty-service-notes__footer-icon {
+  font-size: 16px;
+  color: #d0a648;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.zaidi-warranty-service-notes__footer-note {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #b1ccc8;
+}
+
+/* Comparison Modal */
+.zaidi-warranty-service-notes__modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.zaidi-warranty-service-notes__modal.is-open {
+  display: flex;
+}
+
+.zaidi-warranty-service-notes__modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(8, 34, 30, 0.78);
+  backdrop-filter: blur(2px);
+}
+
+.zaidi-warranty-service-notes__modal-dialog {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: #fbf9f4;
+  color: #0a2422;
+  border: 1px solid #d0a648;
+  border-radius: 2px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.zaidi-warranty-service-notes__modal-head {
+  background-color: #0a2422;
+  color: #fbf9f4;
+  padding: 20px 24px;
+  border-bottom: 1px solid #1c3532;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.zaidi-warranty-service-notes__modal-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #d0a648;
+  margin-bottom: 4px;
+}
+
+.zaidi-warranty-service-notes__modal-title {
+  margin: 0;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #fbf9f4;
+}
+
+.zaidi-warranty-service-notes__modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #1c3532;
+  border-radius: 2px;
+  background-color: transparent;
+  color: #fbf9f4;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.zaidi-warranty-service-notes__modal-close:hover,
+.zaidi-warranty-service-notes__modal-close:focus-visible {
+  border-color: #d0a648;
+  color: #d0a648;
+  outline: none;
+}
+
+.zaidi-warranty-service-notes__modal-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.zaidi-warranty-service-notes__modal-item {
+  background-color: #f4f0e6;
+  border: 1px solid #e4e2dd;
+  border-radius: 2px;
+  padding: 14px 16px;
+}
+
+.zaidi-warranty-service-notes__modal-item-title {
+  margin: 0 0 6px;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #0a2422;
+}
+
+.zaidi-warranty-service-notes__modal-item-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #414847;
+}
+
+.zaidi-warranty-service-notes__modal-disclaimer {
+  margin: 4px 0 0;
+  font-size: 12px;
+  font-style: italic;
+  color: #414847;
+}
+
+.zaidi-warranty-service-notes__modal-foot {
+  background-color: #f4f0e6;
+  border-top: 1px solid #e4e2dd;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.zaidi-warranty-service-notes__modal-done {
+  padding: 11px 24px;
+  border: 1px solid #0a2422;
+  border-radius: 2px;
+  background-color: #0a2422;
+  color: #fbf9f4;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.zaidi-warranty-service-notes__modal-done:hover,
+.zaidi-warranty-service-notes__modal-done:focus-visible {
+  background-color: #08221e;
+  outline: none;
+}
+
+/* --------------------------------------------------------------------------
+   5. Section 4: Zaidi Service Request (.zaidi-service-request)
+   -------------------------------------------------------------------------- */
+.zaidi-service-request {
+  width: 100%;
+  background-color: #fbf9f4;
+  color: #0a2422;
+  padding: 56px 20px 72px;
+}
+
+.zaidi-service-request__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.zaidi-service-request__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Header */
+.zaidi-service-request__header {
+  margin-bottom: 28px;
+}
+
+.zaidi-service-request__eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #414847;
+  margin-bottom: 8px;
+}
+
+.zaidi-service-request__heading {
+  margin: 0;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: #0a2422;
+}
+
+/* Form Fieldsets & Dividers */
+.zaidi-service-request__form {
+  display: flex;
+  flex-direction: column;
+}
+
+.zaidi-service-request__fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.zaidi-service-request__legend {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #414847;
+  margin-bottom: 14px;
+  padding: 0;
+}
+
+.zaidi-service-request__divider {
+  border: 0;
+  border-top: 1px solid #e4e2dd;
+  margin: 28px 0;
+  width: 100%;
+}
+
+/* Piece Cards */
+.zaidi-service-request__pieces {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.zaidi-service-request__piece-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #ffffff;
+  border: 1px solid #e4e2dd;
+  border-radius: 2px;
+  cursor: pointer;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  transition:
+    border-color 150ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-service-request__piece-card:hover,
+.zaidi-service-request__piece-card:focus-visible {
+  border-color: #0a2422;
+  outline: none;
+}
+
+.zaidi-service-request__piece-card.is-selected {
+  border-color: #d0a648;
+  box-shadow: 0 0 0 1px #d0a648;
+}
+
+.zaidi-service-request__piece-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: #f4f0e6;
+  border-radius: 2px;
+}
+
+.zaidi-service-request__piece-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.zaidi-service-request__piece-label {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #0a2422;
+  padding-bottom: 2px;
+}
+
+.zaidi-service-request__notes {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.zaidi-service-request__note {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #414847;
+}
+
+/* Option Chips */
+.zaidi-service-request__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zaidi-service-request__chip {
+  padding: 10px 18px;
+  background-color: #ffffff;
+  color: #0a2422;
+  border: 1px solid #d8d5ce;
+  border-radius: 2px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.25;
+  cursor: pointer;
+  transition:
+    background-color 150ms cubic-bezier(0.2, 0, 0, 1),
+    color 150ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-service-request__chip:hover,
+.zaidi-service-request__chip:focus-visible {
+  border-color: #0a2422;
+  outline: none;
+}
+
+.zaidi-service-request__chip.is-selected {
+  background-color: #0a2422;
+  color: #fbf9f4;
+  border-color: #0a2422;
+  font-weight: 500;
+}
+
+/* Email Field */
+.zaidi-service-request__field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zaidi-service-request__label {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #414847;
+}
+
+.zaidi-service-request__input {
+  width: 100%;
+  height: 46px;
+  padding: 10px 14px;
+  background-color: #ffffff;
+  color: #0a2422;
+  border: 1px solid #d8d5ce;
+  border-radius: 2px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  transition:
+    border-color 150ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-service-request__input::placeholder {
+  color: #7c8583;
+}
+
+.zaidi-service-request__input:focus {
+  border-color: #0a2422;
+  box-shadow: 0 0 0 1px #0a2422;
+  outline: none;
+}
+
+.zaidi-service-request__input.is-invalid {
+  border-color: #9e2a2b;
+  box-shadow: 0 0 0 1px #9e2a2b;
+}
+
+.zaidi-service-request__error {
+  min-height: 18px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9e2a2b;
+}
+
+/* Submit & Confirmation */
+.zaidi-service-request__submit-wrap {
+  margin-top: 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.zaidi-service-request__submit {
+  width: 100%;
+  padding: 16px 24px;
+  background-color: #d0a648;
+  color: #0a2422;
+  border: 1px solid #d0a648;
+  border-radius: 2px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 150ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 150ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.zaidi-service-request__submit:hover,
+.zaidi-service-request__submit:focus-visible {
+  background-color: #c29737;
+  border-color: #c29737;
+  outline: none;
+}
+
+.zaidi-service-request__disclaimer {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #414847;
+}
+
+.zaidi-service-request__confirmation {
+  padding: 14px 16px;
+  background-color: #ffffff;
+  border: 1px solid #d0a648;
+  border-left: 3px solid #0a2422;
+  border-radius: 2px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #0a2422;
+}
+
+/* Timeline Card */
+.zaidi-service-request__timeline-card {
+  background-color: #ffffff;
+  border: 1px solid #e4e2dd;
+  border-radius: 2px;
+  padding: 28px 24px;
+}
+
+.zaidi-service-request__timeline-title {
+  margin: 0 0 24px;
+  font-family: "Bodoni Moda", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #0a2422;
+}
+
+.zaidi-service-request__steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.zaidi-service-request__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.zaidi-service-request__step-marker {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1.5px solid #c8c4bc;
+  background-color: transparent;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.zaidi-service-request__step.is-active .zaidi-service-request__step-marker {
+  border-color: #d0a648;
+  background-color: #d0a648;
+  box-shadow: 0 0 0 3px rgba(208, 166, 72, 0.2);
+}
+
+.zaidi-service-request__step-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.zaidi-service-request__step-name {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #0a2422;
+}
+
+.zaidi-service-request__step-desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #414847;
+}
+
+.zaidi-service-request__timeline-divider {
+  border: 0;
+  border-top: 1px solid #e4e2dd;
+  margin: 24px 0 16px;
+}
+
+.zaidi-service-request__timeline-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zaidi-service-request__timeline-note {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #414847;
+}
+
+/* --------------------------------------------------------------------------
+   6. Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (min-width: 600px) {
+  .zaidi-service-request__pieces {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 640px) {
+  .zaidi-client-care-hero__inner,
+  .zaidi-client-care-hero__quick-inner {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .zaidi-client-care-hero__cards {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 28px;
+  }
+
+  .zaidi-client-care-hero__card:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .zaidi-care-directory {
+    padding: 72px 32px;
+  }
+
+  .zaidi-care-directory__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 36px;
+  }
+
+  .zaidi-warranty-service-notes {
+    padding: 0px;
+  }
+
+  .zaidi-warranty-service-notes__pillars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .zaidi-warranty-service-notes__pillar {
+    padding: 32px 24px;
+    border-bottom: 0;
+    border-right: 1px solid #1c3532;
+  }
+
+  .zaidi-warranty-service-notes__pillar:last-child {
+    border-right: 0;
+  }
+
+  .zaidi-warranty-service-notes__footer {
+    align-items: center;
+    padding: 14px 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .zaidi-client-care-hero__inner {
+    padding: 64px 32px;
+  }
+
+  .zaidi-client-care-hero__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 48px;
+  }
+
+  .zaidi-client-care-hero__heading {
+    font-size: 52px;
+    line-height: 1.1;
+  }
+
+  .zaidi-client-care-hero__cards {
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 0;
+  }
+
+  .zaidi-client-care-hero__card {
+    border-bottom: 0;
+    border-right: 1px solid var(--zcc-hero-border);
+    padding: 24px 24px;
+  }
+
+  .zaidi-client-care-hero__card:first-child {
+    padding-left: 0;
+  }
+
+  .zaidi-client-care-hero__card:last-child {
+    border-right: 0;
+    padding-right: 0;
+  }
+
+  .zaidi-care-directory__grid {
+    gap: 48px;
+  }
+
+  .zaidi-warranty-service-notes__header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 32px;
+  }
+
+  .zaidi-warranty-service-notes__heading {
+    font-size: 34px;
+  }
+
+  .zaidi-warranty-service-notes__pillar {
+    padding: 32px;
+  }
+
+  .zaidi-service-request {
+    padding: 72px 32px 88px;
+  }
+
+  .zaidi-service-request__layout {
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .zaidi-service-request__heading {
+    font-size: 40px;
+  }
+
+  .zaidi-service-request__timeline-card {
+    padding: 32px 28px;
+    position: sticky;
+    top: 32px;
+  }
+}

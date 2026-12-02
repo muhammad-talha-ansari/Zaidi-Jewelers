@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaidi Client Care — Carmel</title>
+
+  <!-- Google Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet"
+  />
+
+  <!-- Shared Header, Footer & Page Stylesheets -->
+  <link rel="stylesheet" href="../../Header/Header.css" />
+  <link rel="stylesheet" href="../../Footer/Footer.css" />
+  <link rel="stylesheet" href="client-care.css" />
+</head>
+<body class="zcc-body">
+  <!-- =====================================================================
+       SHARED HEADER PLACEHOLDER
+       Note: Make sure ../../router.js targets #header-placeholder (or .site-header)
+       and loads ../../Header/Header.html so the header renders like the footer.
+       ===================================================================== -->
+  <header id="header-placeholder" class="site-header-placeholder"></header>
+
+  <!-- =====================================================================
+       MAIN CONTENT
+       ===================================================================== -->
+  <main id="main-content" class="zaidi-client-care-page">
+    <!-- Section 1: Zaidi Client Care Hero -->
+    <section
+      id="zaidi-client-care-hero"
+      class="zaidi-client-care-hero"
+      aria-labelledby="zaidi-client-care-hero-heading"
+    >
+      <div class="zaidi-client-care-hero__inner">
+        <div class="zaidi-client-care-hero__layout">
+          <!-- 1. Text / Content Block (First on Mobile, Left on Desktop) -->
+          <div class="zaidi-client-care-hero__content">
+            <div class="zaidi-client-care-hero__eyebrow">
+              <span class="zaidi-client-care-hero__rule" aria-hidden="true"></span>
+              <span class="zaidi-client-care-hero__eyebrow-text">Zaidi Client Care · Carmel</span>
+            </div>
+
+            <h1 id="zaidi-client-care-hero-heading" class="zaidi-client-care-hero__heading">
+              How can we help?
+            </h1>
+
+            <p class="zaidi-client-care-hero__description">
+              Personal attention for every piece—from complimentary cleaning and bespoke resizing to insured atelier care.
+            </p>
+
+            <div class="zaidi-client-care-hero__actions">
+              <a
+                href="#service-request"
+                class="zaidi-client-care-hero__btn zaidi-client-care-hero__btn--primary"
+                data-hero-action="request-service"
+              >
+                <span>Request a service</span>
+              </a>
+
+              <a
+                href="#salon-contact"
+                class="zaidi-client-care-hero__btn zaidi-client-care-hero__btn--secondary"
+                data-hero-action="talk-to-someone"
+              >
+                <span>Talk to someone</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 2. Atelier Media Frame (Second on Mobile, Right on Desktop) -->
+          <div class="zaidi-client-care-hero__media-col">
+            <figure class="zaidi-client-care-hero__frame">
+              <div class="zaidi-client-care-hero__image-box">
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/How_can_we_help_image.jpg?v=1796220251"
+                  alt="Zaidi fine jewelry atelier care with diamond ring and jeweler loupe on green velvet"
+                  class="zaidi-client-care-hero__image"
+                />
+              </div>
+              <figcaption class="zaidi-client-care-hero__caption">
+                <span class="zaidi-client-care-hero__caption-title">Carmel Atelier</span>
+                <span class="zaidi-client-care-hero__caption-note">Complimentary inspection</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Quick-Action Cards Bar (Third on Mobile, Bottom on Desktop) -->
+      <div class="zaidi-client-care-hero__quick-bar">
+        <div class="zaidi-client-care-hero__quick-inner">
+          <div class="zaidi-client-care-hero__cards" role="list" aria-label="Client care quick actions">
+            <a
+              href="#service-request"
+              role="listitem"
+              class="zaidi-client-care-hero__card"
+              data-quick-card="service"
+            >
+              <span class="material-symbols-outlined zaidi-client-care-hero__card-icon" aria-hidden="true">diamond</span>
+              <div class="zaidi-client-care-hero__card-body">
+                <div class="zaidi-client-care-hero__card-top">
+                  <h2 class="zaidi-client-care-hero__card-title">Request a service</h2>
+                  <span class="material-symbols-outlined zaidi-client-care-hero__card-arrow" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="zaidi-client-care-hero__card-sub">Cleaning, resizing, engraving, repair</p>
+              </div>
+            </a>
+
+            <a
+              href="#track-order"
+              role="listitem"
+              class="zaidi-client-care-hero__card"
+              data-quick-card="track"
+            >
+              <span class="material-symbols-outlined zaidi-client-care-hero__card-icon" aria-hidden="true">local_shipping</span>
+              <div class="zaidi-client-care-hero__card-body">
+                <div class="zaidi-client-care-hero__card-top">
+                  <h2 class="zaidi-client-care-hero__card-title">Track an order</h2>
+                  <span class="material-symbols-outlined zaidi-client-care-hero__card-arrow" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="zaidi-client-care-hero__card-sub">No account needed</p>
+              </div>
+            </a>
+
+            <a
+              href="#start-return"
+              role="listitem"
+              class="zaidi-client-care-hero__card"
+              data-quick-card="return"
+            >
+              <span class="material-symbols-outlined zaidi-client-care-hero__card-icon" aria-hidden="true">assignment_return</span>
+              <div class="zaidi-client-care-hero__card-body">
+                <div class="zaidi-client-care-hero__card-top">
+                  <h2 class="zaidi-client-care-hero__card-title">Start a return</h2>
+                  <span class="material-symbols-outlined zaidi-client-care-hero__card-arrow" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="zaidi-client-care-hero__card-sub">Eligibility shown on your order</p>
+              </div>
+            </a>
+
+            <a
+              href="#salon-contact"
+              role="listitem"
+              class="zaidi-client-care-hero__card"
+              data-quick-card="contact"
+            >
+              <span class="material-symbols-outlined zaidi-client-care-hero__card-icon" aria-hidden="true">support_agent</span>
+              <div class="zaidi-client-care-hero__card-body">
+                <div class="zaidi-client-care-hero__card-top">
+                  <h2 class="zaidi-client-care-hero__card-title">Talk to someone</h2>
+                  <span class="material-symbols-outlined zaidi-client-care-hero__card-arrow" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="zaidi-client-care-hero__card-sub">Call, text, email or come in</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Zaidi Care Directory -->
+    <section
+      id="zaidi-care-directory"
+      class="zaidi-care-directory"
+      aria-label="Client care directory"
+    >
+      <div class="zaidi-care-directory__inner">
+        <div class="zaidi-care-directory__grid">
+          <!-- Column 1: Orders and delivery -->
+          <div class="zaidi-care-directory__column">
+            <h2 class="zaidi-care-directory__heading">Orders and delivery</h2>
+            <ul class="zaidi-care-directory__list">
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#where-is-my-order"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Orders and delivery"
+                  data-care-topic="Where is my order"
+                >
+                  <span class="zaidi-care-directory__label">Where is my order</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#shipping-and-insurance"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Orders and delivery"
+                  data-care-topic="Shipping and insurance"
+                >
+                  <span class="zaidi-care-directory__label">Shipping and insurance</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#returns-and-exchanges"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Orders and delivery"
+                  data-care-topic="Returns and exchanges"
+                >
+                  <span class="zaidi-care-directory__label">Returns and exchanges</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#collecting-in-carmel"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Orders and delivery"
+                  data-care-topic="Collecting in Carmel"
+                >
+                  <span class="zaidi-care-directory__label">Collecting in Carmel</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#custom-order-terms"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Orders and delivery"
+                  data-care-topic="Custom order terms"
+                >
+                  <span class="zaidi-care-directory__label">Custom order terms</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Jewelry services -->
+          <div class="zaidi-care-directory__column">
+            <h2 class="zaidi-care-directory__heading">Jewelry services</h2>
+            <ul class="zaidi-care-directory__list">
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#service-request"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Jewelry services"
+                  data-care-topic="Resizing"
+                >
+                  <span class="zaidi-care-directory__label">Resizing</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#service-request"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Jewelry services"
+                  data-care-topic="Cleaning and inspection"
+                >
+                  <span class="zaidi-care-directory__label">Cleaning and inspection</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#service-request"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Jewelry services"
+                  data-care-topic="Engraving"
+                >
+                  <span class="zaidi-care-directory__label">Engraving</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#service-request"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Jewelry services"
+                  data-care-topic="Repairs"
+                >
+                  <span class="zaidi-care-directory__label">Repairs</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#service-request"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Jewelry services"
+                  data-care-topic="Appraisals"
+                >
+                  <span class="zaidi-care-directory__label">Appraisals</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#service-request"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Jewelry services"
+                  data-care-topic="Heirloom redesign"
+                >
+                  <span class="zaidi-care-directory__label">Heirloom redesign</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Protection and payment -->
+          <div class="zaidi-care-directory__column">
+            <h2 class="zaidi-care-directory__heading">Protection and payment</h2>
+            <ul class="zaidi-care-directory__list">
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#protection-notice"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Protection and payment"
+                  data-care-topic="Manufacturing warranty"
+                >
+                  <span class="zaidi-care-directory__label">Manufacturing warranty</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#protection-notice"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Protection and payment"
+                  data-care-topic="Jewelry insurance"
+                >
+                  <span class="zaidi-care-directory__label">Jewelry insurance</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#financing"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Protection and payment"
+                  data-care-topic="Financing"
+                >
+                  <span class="zaidi-care-directory__label">Financing</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#payment-methods"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Protection and payment"
+                  data-care-topic="Payment methods"
+                >
+                  <span class="zaidi-care-directory__label">Payment methods</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+              <li class="zaidi-care-directory__item">
+                <a
+                  href="#gift-cards"
+                  class="zaidi-care-directory__link"
+                  data-care-category="Protection and payment"
+                  data-care-topic="Gift cards"
+                >
+                  <span class="zaidi-care-directory__label">Gift cards</span>
+                  <span
+                    class="material-symbols-outlined zaidi-care-directory__chevron"
+                    aria-hidden="true"
+                    >chevron_right</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Zaidi Warranty Service Notes -->
+    <section
+      id="zaidi-warranty-service-notes"
+      class="zaidi-warranty-service-notes"
+      aria-labelledby="zaidi-warranty-service-notes-heading"
+    >
+      <div class="zaidi-warranty-service-notes__inner">
+        <article class="zaidi-warranty-service-notes__dossier">
+          <!-- Dossier Top Header -->
+          <div class="zaidi-warranty-service-notes__header">
+            <div class="zaidi-warranty-service-notes__header-copy">
+              <div class="zaidi-warranty-service-notes__eyebrow">
+                <span class="zaidi-warranty-service-notes__rule" aria-hidden="true"></span>
+                <span class="zaidi-warranty-service-notes__eyebrow-text">Warranty &amp; Service Notes</span>
+              </div>
+              <h2
+                id="zaidi-warranty-service-notes-heading"
+                class="zaidi-warranty-service-notes__heading"
+              >
+                Warranty, Zaidi services and insurance are three different things
+              </h2>
+            </div>
+
+            <div class="zaidi-warranty-service-notes__action">
+              <button
+                type="button"
+                class="zaidi-warranty-service-notes__cta"
+                data-warranty-open-comparison
+                aria-haspopup="dialog"
+                aria-controls="zaidi-warranty-service-notes-modal"
+              >
+                <span class="zaidi-warranty-service-notes__cta-label">Read the comparison</span>
+                <span
+                  class="material-symbols-outlined zaidi-warranty-service-notes__cta-arrow"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </button>
+            </div>
+          </div>
+
+          <!-- Three-Pillar Comparison Columns -->
+          <div class="zaidi-warranty-service-notes__pillars" role="list" aria-label="Protection pillars">
+            <div class="zaidi-warranty-service-notes__pillar" role="listitem">
+              <div class="zaidi-warranty-service-notes__pillar-meta">
+                <span class="zaidi-warranty-service-notes__pillar-code">01 · Craftsmanship</span>
+                <span
+                  class="material-symbols-outlined zaidi-warranty-service-notes__pillar-icon"
+                  aria-hidden="true"
+                  >verified_user</span
+                >
+              </div>
+              <h3 class="zaidi-warranty-service-notes__pillar-title">Manufacturing warranty</h3>
+              <p class="zaidi-warranty-service-notes__pillar-desc">
+                Covers faults in how a piece was made—structural settings, clasps, and original metalwork.
+              </p>
+            </div>
+
+            <div class="zaidi-warranty-service-notes__pillar" role="listitem">
+              <div class="zaidi-warranty-service-notes__pillar-meta">
+                <span class="zaidi-warranty-service-notes__pillar-code">02 · Atelier Upkeep</span>
+                <span
+                  class="material-symbols-outlined zaidi-warranty-service-notes__pillar-icon"
+                  aria-hidden="true"
+                  >cleaning_services</span
+                >
+              </div>
+              <h3 class="zaidi-warranty-service-notes__pillar-title">Zaidi services</h3>
+              <p class="zaidi-warranty-service-notes__pillar-desc">
+                Covers ongoing upkeep—complimentary cleaning, prong inspection, resizing, and restoration.
+              </p>
+            </div>
+
+            <div class="zaidi-warranty-service-notes__pillar" role="listitem">
+              <div class="zaidi-warranty-service-notes__pillar-meta">
+                <span class="zaidi-warranty-service-notes__pillar-code">03 · External Policy</span>
+                <span
+                  class="material-symbols-outlined zaidi-warranty-service-notes__pillar-icon"
+                  aria-hidden="true"
+                  >shield</span
+                >
+              </div>
+              <h3 class="zaidi-warranty-service-notes__pillar-title">Jewelry insurance</h3>
+              <p class="zaidi-warranty-service-notes__pillar-desc">
+                Covers loss, theft and damage from an insurer rather than from us. Zaidi is not the insurer and does not underwrite any policy.
+              </p>
+            </div>
+          </div>
+
+          <!-- Footer Disclaimer Strip -->
+          <div class="zaidi-warranty-service-notes__footer">
+            <span
+              class="material-symbols-outlined zaidi-warranty-service-notes__footer-icon"
+              aria-hidden="true"
+              >info</span
+            >
+            <p class="zaidi-warranty-service-notes__footer-note">
+              TBC · Warranty duration, service eligibility and whether a separate care plan exists are still to be confirmed.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Comparison Modal -->
+      <div
+        id="zaidi-warranty-service-notes-modal"
+        class="zaidi-warranty-service-notes__modal"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-labelledby="zaidi-warranty-service-notes-modal-title"
+        data-warranty-modal
+      >
+        <div
+          class="zaidi-warranty-service-notes__modal-backdrop"
+          data-warranty-close-comparison
+        ></div>
+        <div class="zaidi-warranty-service-notes__modal-dialog">
+          <div class="zaidi-warranty-service-notes__modal-head">
+            <div>
+              <span class="zaidi-warranty-service-notes__modal-kicker">Policy Comparison</span>
+              <h3
+                id="zaidi-warranty-service-notes-modal-title"
+                class="zaidi-warranty-service-notes__modal-title"
+              >
+                Manufacturing Warranty vs. Zaidi Services vs. Insurance
+              </h3>
+            </div>
+            <button
+              type="button"
+              class="zaidi-warranty-service-notes__modal-close"
+              aria-label="Close comparison modal"
+              data-warranty-close-comparison
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="zaidi-warranty-service-notes__modal-body">
+            <div class="zaidi-warranty-service-notes__modal-item">
+              <h4 class="zaidi-warranty-service-notes__modal-item-title">
+                01 · Manufacturing Warranty
+              </h4>
+              <p class="zaidi-warranty-service-notes__modal-item-text">
+                Applies to structural or production faults in settings, clasps, and original metalwork crafted by Zaidi.
+              </p>
+            </div>
+
+            <div class="zaidi-warranty-service-notes__modal-item">
+              <h4 class="zaidi-warranty-service-notes__modal-item-title">
+                02 · Zaidi Services
+              </h4>
+              <p class="zaidi-warranty-service-notes__modal-item-text">
+                Covers ongoing atelier care such as complimentary cleaning, prong checks, resizing, engraving, and repairs.
+              </p>
+            </div>
+
+            <div class="zaidi-warranty-service-notes__modal-item">
+              <h4 class="zaidi-warranty-service-notes__modal-item-title">
+                03 · Jewelry Insurance
+              </h4>
+              <p class="zaidi-warranty-service-notes__modal-item-text">
+                An external policy underwritten by an insurer covering loss, theft, or accidental damage outside standard atelier care.
+              </p>
+            </div>
+
+            <p class="zaidi-warranty-service-notes__modal-disclaimer">
+              TBC · Warranty duration, service eligibility and whether a separate care plan exists are still to be confirmed.
+            </p>
+          </div>
+
+          <div class="zaidi-warranty-service-notes__modal-foot">
+            <button
+              type="button"
+              class="zaidi-warranty-service-notes__modal-done"
+              data-warranty-close-comparison
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Zaidi Service Request -->
+    <section
+      id="zaidi-service-request"
+      class="zaidi-service-request"
+      aria-labelledby="zaidi-service-request-heading"
+    >
+      <div class="zaidi-service-request__inner">
+        <div class="zaidi-service-request__layout">
+          <!-- Left Column: Service Request Form -->
+          <div class="zaidi-service-request__form-col">
+            <div class="zaidi-service-request__header">
+              <span class="zaidi-service-request__eyebrow">Service Request</span>
+              <h2 id="zaidi-service-request-heading" class="zaidi-service-request__heading">
+                What needs doing?
+              </h2>
+            </div>
+
+            <form class="zaidi-service-request__form" novalidate data-service-request-form>
+              <!-- 1. Which Piece -->
+              <fieldset class="zaidi-service-request__fieldset">
+                <legend class="zaidi-service-request__legend">Which piece</legend>
+
+                <div class="zaidi-service-request__pieces" role="radiogroup" aria-label="Which piece">
+                  <button
+                    type="button"
+                    class="zaidi-service-request__piece-card is-selected"
+                    role="radio"
+                    aria-checked="true"
+                    data-piece-option="Pear halo ring"
+                  >
+                    <div class="zaidi-service-request__piece-thumb">
+                      <img
+                        src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/what_Pear_halo_ring.png?v=1796222079"
+                        alt="Pear halo ring"
+                        class="zaidi-service-request__piece-img"
+                      />
+                    </div>
+                    <span class="zaidi-service-request__piece-label">Pear halo ring</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="zaidi-service-request__piece-card"
+                    role="radio"
+                    aria-checked="false"
+                    data-piece-option="Diamond hoops"
+                  >
+                    <div class="zaidi-service-request__piece-thumb">
+                      <img
+                        src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Diamond_hoops.jpg?v=1796222077"
+                        alt="Diamond hoops"
+                        class="zaidi-service-request__piece-img"
+                      />
+                    </div>
+                    <span class="zaidi-service-request__piece-label">Diamond hoops</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="zaidi-service-request__piece-card"
+                    role="radio"
+                    aria-checked="false"
+                    data-piece-option="Knot pendant"
+                  >
+                    <div class="zaidi-service-request__piece-thumb">
+                      <img
+                        src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Knot_pendant.jpg?v=1796222077"
+                        alt="Knot pendant"
+                        class="zaidi-service-request__piece-img"
+                      />
+                    </div>
+                    <span class="zaidi-service-request__piece-label">Knot pendant</span>
+                  </button>
+                </div>
+
+                <div class="zaidi-service-request__notes">
+                  <p class="zaidi-service-request__note">
+                    Pieces you bought from us are listed automatically.
+                  </p>
+                  <p class="zaidi-service-request__note">
+                    TBC · Whether Zaidi services jewelry purchased elsewhere, and on what terms, is not confirmed.
+                  </p>
+                </div>
+              </fieldset>
+
+              <hr class="zaidi-service-request__divider" />
+
+              <!-- 2. What Is Needed -->
+              <fieldset class="zaidi-service-request__fieldset">
+                <legend class="zaidi-service-request__legend">What is needed</legend>
+
+                <div class="zaidi-service-request__chips" role="radiogroup" aria-label="What is needed">
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip is-selected"
+                    role="radio"
+                    aria-checked="true"
+                    data-service-option="Resizing"
+                  >
+                    Resizing
+                  </button>
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip"
+                    role="radio"
+                    aria-checked="false"
+                    data-service-option="Cleaning"
+                  >
+                    Cleaning
+                  </button>
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip"
+                    role="radio"
+                    aria-checked="false"
+                    data-service-option="Engraving"
+                  >
+                    Engraving
+                  </button>
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip"
+                    role="radio"
+                    aria-checked="false"
+                    data-service-option="Repair"
+                  >
+                    Repair
+                  </button>
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip"
+                    role="radio"
+                    aria-checked="false"
+                    data-service-option="Appraisal"
+                  >
+                    Appraisal
+                  </button>
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip"
+                    role="radio"
+                    aria-checked="false"
+                    data-service-option="Not sure"
+                  >
+                    Not sure
+                  </button>
+                </div>
+              </fieldset>
+
+              <hr class="zaidi-service-request__divider" />
+
+              <!-- 3. How Will It Reach Us -->
+              <fieldset class="zaidi-service-request__fieldset">
+                <legend class="zaidi-service-request__legend">How will it reach us</legend>
+
+                <div class="zaidi-service-request__chips" role="radiogroup" aria-label="How will it reach us">
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip is-selected"
+                    role="radio"
+                    aria-checked="true"
+                    data-delivery-option="I'll bring it in"
+                  >
+                    I'll bring it in
+                  </button>
+                  <button
+                    type="button"
+                    class="zaidi-service-request__chip"
+                    role="radio"
+                    aria-checked="false"
+                    data-delivery-option="Send me an insured label"
+                  >
+                    Send me an insured label
+                  </button>
+                </div>
+              </fieldset>
+
+              <hr class="zaidi-service-request__divider" />
+
+              <!-- 4. Client Email -->
+              <div class="zaidi-service-request__field-group">
+                <label
+                  for="zaidi-service-request-email"
+                  class="zaidi-service-request__label"
+                >
+                  Your email address
+                </label>
+                <input
+                  id="zaidi-service-request-email"
+                  name="client_email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="name@example.com"
+                  class="zaidi-service-request__input"
+                  required
+                  data-service-email-input
+                />
+                <span
+                  class="zaidi-service-request__error"
+                  role="alert"
+                  aria-live="polite"
+                  data-service-email-error
+                ></span>
+              </div>
+
+              <!-- Submit Action -->
+              <div class="zaidi-service-request__submit-wrap">
+                <button
+                  type="submit"
+                  class="zaidi-service-request__submit"
+                  data-service-submit-btn
+                >
+                  Send the request
+                </button>
+
+                <p class="zaidi-service-request__disclaimer">
+                  We will come back with whether it is covered, what it would cost if not, and how long it will take. Nothing is done without your approval.
+                </p>
+
+                <div
+                  class="zaidi-service-request__confirmation"
+                  role="status"
+                  aria-live="polite"
+                  data-service-confirmation
+                  hidden
+                ></div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Column: Process Timeline Card -->
+          <aside class="zaidi-service-request__timeline-col" aria-label="What happens after you send it">
+            <div class="zaidi-service-request__timeline-card">
+              <h3 class="zaidi-service-request__timeline-title">What happens after you send it</h3>
+
+              <ol class="zaidi-service-request__steps">
+                <li class="zaidi-service-request__step is-active">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">Requested</strong>
+                    <p class="zaidi-service-request__step-desc">You get a reference straight away</p>
+                  </div>
+                </li>
+
+                <li class="zaidi-service-request__step">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">Received</strong>
+                    <p class="zaidi-service-request__step-desc">Checked in</p>
+                  </div>
+                </li>
+
+                <li class="zaidi-service-request__step">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">Inspection</strong>
+                    <p class="zaidi-service-request__step-desc">Assessment</p>
+                  </div>
+                </li>
+
+                <li class="zaidi-service-request__step">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">Approval, if needed</strong>
+                    <p class="zaidi-service-request__step-desc">Only if something is not covered</p>
+                  </div>
+                </li>
+
+                <li class="zaidi-service-request__step">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">In progress</strong>
+                  </div>
+                </li>
+
+                <li class="zaidi-service-request__step">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">Final check</strong>
+                    <p class="zaidi-service-request__step-desc">Before it comes back to you</p>
+                  </div>
+                </li>
+
+                <li class="zaidi-service-request__step">
+                  <span class="zaidi-service-request__step-marker" aria-hidden="true"></span>
+                  <div class="zaidi-service-request__step-body">
+                    <strong class="zaidi-service-request__step-name">Ready</strong>
+                    <p class="zaidi-service-request__step-desc">Collect, or insured return</p>
+                  </div>
+                </li>
+              </ol>
+
+              <hr class="zaidi-service-request__timeline-divider" />
+
+              <div class="zaidi-service-request__timeline-notes">
+                <p class="zaidi-service-request__timeline-note">
+                  These mirror Jewel360's own statuses. The website reads them; it does not keep a second copy.
+                </p>
+                <p class="zaidi-service-request__timeline-note">
+                  TBC · Live status depends on the integration. If it is unavailable, the fallback is a reference number and a notification on change.
+                </p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       SHARED FOOTER PLACEHOLDER
+       ===================================================================== -->
+  <footer id="footer-placeholder" class="site-footer-placeholder"></footer>
+
+  <!-- =====================================================================
+       SCRIPTS
+       ===================================================================== -->
+  <script src="../../router.js"></script>
+  <script src="client-care.js" defer></script>
+</body>
+</html>

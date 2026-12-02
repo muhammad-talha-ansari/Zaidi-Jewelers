@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn — Zaidi Jewelers</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400&family=Manrope:wght@300;400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Shared Header & Footer CSS -->
+  <link rel="stylesheet" href="../../Header/Header.css" />
+  <link rel="stylesheet" href="../../Footer/Footer.css" />
+
+  <!-- Learn Page CSS -->
+  <link rel="stylesheet" href="learn.css" />
+</head>
+<body>
+  <!-- Header Placeholder (Loaded via router.js) -->
+  <div id="header-placeholder"></div>
+
+  <div class="learn-page-shell">
+    <!-- TOP HERO BANNER -->
+    <header class="learn-hero">
+      <img
+        src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Learn_Background_Cover_Image.webp?v=1796214670"
+        alt=""
+        aria-hidden="true"
+        class="hero-bg-img"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Subtle Top Editorial Gold Accent -->
+      <div class="hero-top-accent" aria-hidden="true">
+        <span class="gold-rule"></span>
+      </div>
+
+      <!-- Centered Hero Copy -->
+      <div class="hero-center-copy">
+        <span class="hero-eyebrow">Zaidi Fine Jewelry Guide</span>
+        <h1 class="hero-title">Learn</h1>
+        <p class="hero-subtitle">
+          Enough to make a decision you will not second-guess. Never written to make you feel behind.
+        </p>
+      </div>
+
+      <!-- Centered Bottom Scroll-Down Arrow -->
+      <div class="hero-bottom-arrow-wrap">
+        <button
+          type="button"
+          id="heroScrollDownBtn"
+          class="hero-scroll-btn"
+          aria-label="Scroll down to start guide"
+          data-scroll-target="#section-start-heading"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="learn-main">
+      <!-- SECTION 1: NOT SURE WHERE TO START? -->
+      <section aria-labelledby="section-start-heading" class="section-beige" id="section-start-heading">
+        <div class="container stack-xl">
+          <div class="section-intro">
+            <nav aria-label="Breadcrumb" class="breadcrumb-nav">
+              <span>Learn</span>
+              <span>/</span>
+              <span>Engagement &amp; Wedding</span>
+              <span>/</span>
+              <span class="breadcrumb-current">Not sure where to start?</span>
+            </nav>
+            <h2 class="headline-lg">Not sure where to start?</h2>
+            <p class="body-md muted-text">
+              There are three ways to buy an engagement ring at Zaidi. They suit different people, and none of them requires you to fill anything in first.
+            </p>
+          </div>
+
+          <!-- 3 Route Cards -->
+          <div class="routes-grid">
+            <!-- Route 1 -->
+            <article class="route-card">
+              <div class="route-card-body">
+                <div class="aspect-4-3 media-frame">
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Zaidi_Custom_Designs_Image.jpg?v=1796214731"
+                    alt="Bespoke engagement ring sketch beside a loose diamond and jeweler calipers"
+                  />
+                </div>
+                <h3 class="title-lg">Zaidi Custom Designs</h3>
+                <p class="body-sm muted-text">
+                  Best when you want more control over the design, want something changed, are working with an inherited stone, or want Lightworks — which is only available here.
+                </p>
+                <p class="body-sm muted-text">
+                  More collaborative and more configurable. Timeline depends on the project.
+                </p>
+              </div>
+              <footer class="route-card-foot">
+                <a href="../Custom/custom.html" class="gold-underline-link">Explore Zaidi Custom</a>
+              </footer>
+            </article>
+
+            <!-- Route 2 -->
+            <article class="route-card">
+              <div class="route-card-body">
+                <div class="aspect-4-3 media-frame">
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Online_Ring_Builder_image.jpg?v=1796214790"
+                    alt="Solitaire diamond engagement ring resting on warm travertine stone"
+                  />
+                </div>
+                <h3 class="title-lg">Online Ring Builder</h3>
+                <p class="body-sm muted-text">
+                  Best when you want to choose a setting and a diamond online in a straightforward build flow, with natural or regular lab-grown stones and GIA or IGI certification.
+                </p>
+                <p class="body-sm muted-text">
+                  Fewer design decisions than a fully custom project. Timeline depends on the selected setting and diamond. Lightworks is not available in the Builder.
+                </p>
+              </div>
+              <footer class="route-card-foot">
+                <a href="/Pages/Ring Builder/ring-builder.html" class="gold-underline-link">Open the Ring Builder</a>
+              </footer>
+            </article>
+
+            <!-- Route 3 -->
+            <article class="route-card">
+              <div class="route-card-body">
+                <div class="aspect-4-3 media-frame">
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Ready-to-ship_rings_Image.jpg?v=1796214839"
+                    alt="Finished diamond engagement rings inside an emerald green velvet box"
+                  />
+                </div>
+                <h3 class="title-lg">Ready-to-ship rings</h3>
+                <p class="body-sm muted-text">
+                  Best when you prefer an existing design as it is, or you have a tighter timeline and need something that is already made.
+                </p>
+                <p class="body-sm muted-text">
+                  Best suited to tighter timelines when the piece is actually in stock. Least configuration.
+                </p>
+              </div>
+              <footer class="route-card-foot">
+                <a href="/Pages/Collection/collection.html" class="gold-underline-link">Shop Engagement Rings</a>
+              </footer>
+            </article>
+          </div>
+
+          <!-- INTERACTIVE ROUTE SIGNPOST BOX -->
+          <div class="signpost-card">
+            <div class="signpost-header">
+              <div>
+                <h3 class="headline-sm">Which route sounds most like you?</h3>
+                <p class="body-sm muted-text">
+                  Optional, answered in one tap, and nothing is saved. This is a signpost, not a questionnaire.
+                </p>
+              </div>
+              <span class="label-sm gold-text-accent">One-tap signpost</span>
+            </div>
+
+            <div class="signpost-options-grid" role="group" aria-label="Route signpost selector">
+              <!-- Option 1 -->
+              <button
+                type="button"
+                class="route-option is-selected"
+                data-route="custom"
+                data-cta-label="Explore Zaidi Custom"
+                data-cta-href="../Custom/custom.html"
+                data-cta-note="Tailored bespoke collaboration, heirloom stone resets & Lightworks."
+                aria-pressed="true"
+              >
+                <span class="route-option-text">
+                  I want something designed with me — <strong>Zaidi Custom</strong>
+                </span>
+                <span class="material-symbols-outlined route-option-icon" aria-hidden="true">check_circle</span>
+              </button>
+
+              <!-- Option 2 -->
+              <button
+                type="button"
+                class="route-option"
+                data-route="builder"
+                data-cta-label="Open Ring Builder"
+                data-cta-href="../Ring Builder/ring-builder.html"
+                data-cta-note="Pair your preferred setting with a certified natural or lab-grown diamond."
+                aria-pressed="false"
+              >
+                <span class="route-option-text">
+                  I want to build it myself online — <strong>Ring Builder</strong>
+                </span>
+                <span class="material-symbols-outlined route-option-icon" aria-hidden="true">radio_button_unchecked</span>
+              </button>
+
+              <!-- Option 3 -->
+              <button
+                type="button"
+                class="route-option"
+                data-route="ready"
+                data-cta-label="Shop Engagement Rings"
+                data-cta-href="../Collection/collection.html"
+                data-cta-note="Ready-to-ship signature pieces available for immediate insured dispatch."
+                aria-pressed="false"
+              >
+                <span class="route-option-text">
+                  I want to choose something ready — <strong>Shop rings</strong>
+                </span>
+                <span class="material-symbols-outlined route-option-icon" aria-hidden="true">radio_button_unchecked</span>
+              </button>
+            </div>
+
+            <!-- Dynamic Action Bar -->
+            <div class="signpost-footer">
+              <div class="signpost-cta-cluster">
+                <a id="signpost-primary-cta" href="../Custom/custom.html" class="btn-gold-primary">
+                  <span id="signpost-primary-cta-label">Explore Zaidi Custom</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span id="signpost-cta-note" class="signpost-dynamic-note">
+                  Tailored bespoke collaboration, heirloom stone resets &amp; Lightworks.
+                </span>
+              </div>
+
+              <a href="/Pages/Appointment/appointment.html" class="appointment-link">
+                Book an Engagement Appointment
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: LEARN -> DIAMONDS -->
+      <section aria-labelledby="section-diamonds-heading" class="section-stone border-top-sand">
+        <div class="container stack-xl">
+          <div class="section-intro">
+            <h2 id="section-diamonds-heading" class="headline-lg">Learn → Diamonds</h2>
+            <p class="body-md muted-text">
+              Where the light-performance material now lives. It is education, not a shopping destination.
+            </p>
+          </div>
+
+          <!-- Asymmetric Feature Grid -->
+          <div class="diamonds-feature-grid">
+            <!-- Left Tall Feature -->
+            <article class="feature-tall">
+              <div class="tall-img-wrap media-frame">
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/What_is_light_performance.jpg?v=1796214951"
+                  alt="Macro view of a round brilliant cut diamond refracting golden light on dark emerald velvet"
+                />
+              </div>
+              <div class="feature-copy">
+                <h3 class="title-lg">What is light performance?</h3>
+                <p class="body-md muted-text">
+                  Cut grade is useful, but it does not capture every aspect of how a diamond looks in motion and under different lighting.
+                </p>
+              </div>
+            </article>
+
+            <!-- Right Stacked Features -->
+            <div class="feature-stack">
+              <article class="feature-small">
+                <div class="aspect-4-3 media-frame">
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Natural_lab_grown_and_Lightworks.jpg?v=1796214951"
+                    alt="Three loose faceted diamonds arranged side by side on warm travertine stone"
+                  />
+                </div>
+                <div class="feature-copy">
+                  <h3 class="title-lg">Natural, lab grown and Lightworks</h3>
+                  <p class="body-sm muted-text">Three options, and which Zaidi routes carry which.</p>
+                </div>
+              </article>
+
+              <article class="feature-small">
+                <div class="aspect-4-3 media-frame relative-box">
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Why_similar_grades_can_look_different.jpg?v=1796214950"
+                    alt="Lightworks oval diamond specimen photographed on warm alabaster surface"
+                  />
+                  <div class="overlay-badge-top">
+                    <span class="specimen-tag">The Lightworks Diamond</span>
+                  </div>
+                </div>
+                <div class="feature-copy">
+                  <h3 class="title-lg">Why similar grades can look different</h3>
+                  <p class="body-sm muted-text">Two certificates, two very different stones.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- 6-Card Diamond Guide Grid -->
+          <div class="guides-six-grid">
+            <a href="#guide-aset" class="guide-tile">
+              <h3 class="title-lg">Understanding ASET and performance imagery</h3>
+              <p class="body-sm muted-text">What the colors mean and what they do not tell you.</p>
+            </a>
+
+            <a href="#featured-guide" class="guide-tile">
+              <h3 class="title-lg">Bow-tie in elongated shapes</h3>
+              <p class="body-sm muted-text">How to look at an oval, pear or marquise properly.</p>
+            </a>
+
+            <a href="#guide-motion" class="guide-tile">
+              <h3 class="title-lg">How to compare diamonds in motion</h3>
+              <p class="body-sm muted-text">Why video matters more than a still photograph.</p>
+            </a>
+
+            <a href="#guide-4cs" class="guide-tile">
+              <h3 class="title-lg">The 4Cs, briefly</h3>
+              <p class="body-sm muted-text">A short, honest version.</p>
+            </a>
+
+            <a href="#guide-certificate" class="guide-tile">
+              <h3 class="title-lg">How to read a certificate</h3>
+              <p class="body-sm muted-text">GIA and IGI, and what each line means.</p>
+            </a>
+
+            <a href="#guide-shapes" class="guide-tile">
+              <h3 class="title-lg">Every shape, compared</h3>
+              <p class="body-sm muted-text">Outlines, proportions and what changes between them.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: FEATURED GUIDE TEMPLATE -->
+      <section id="featured-guide" aria-labelledby="guide-bowtie-heading" class="section-beige border-top-sand">
+        <div class="container">
+          <div class="article-layout">
+            <!-- Main Article Column -->
+            <article class="article-main">
+              <header class="article-head">
+                <h2 id="guide-bowtie-heading" class="headline-lg">Bow-tie in elongated diamond shapes</h2>
+                <p class="body-md muted-text">
+                  A few minutes, and you will know what to look for when you watch an oval turn.
+                </p>
+              </header>
+
+              <figure class="gold-framed-figure">
+                <div class="aspect-16-9">
+                  <img
+                    src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Bow-tie_in_elongated_diamond_shapes_image_3.jpg?v=1796215101"
+                    alt="Macro view of an elongated oval diamond showing facet symmetry and light behavior"
+                  />
+                </div>
+              </figure>
+
+              <div class="prose-block">
+                <p class="body-md muted-text">
+                  A bow-tie is a darker band across the middle of an elongated diamond — oval, pear, marquise, sometimes radiant. It happens because your own head and shoulders block light that would otherwise enter that part of the stone.
+                </p>
+                <p class="body-md muted-text">
+                  Bow-tie effects can appear to varying degrees in elongated shapes. The way to judge it is to evaluate the actual stone in motion and under consistent viewing conditions, rather than from a single retouched photograph.
+                </p>
+              </div>
+
+              <div class="prose-block">
+                <h3 class="headline-sm">What certificates do not cover</h3>
+                <p class="body-md muted-text">
+                  There is no bow-tie line on a GIA or IGI report. Cut grade is one useful measure among several, and no single metric describes the whole of how a diamond looks. That is why we show you the stone itself.
+                </p>
+              </div>
+
+              <aside class="callout-box">
+                <h4 class="title-md">How to look</h4>
+                <p class="body-sm muted-text">
+                  Watch the video rather than the photograph, and compare stones under the same conditions. What you are judging is how the stone behaves across a full rotation, not a single frame.
+                </p>
+              </aside>
+
+              <div>
+                <a href="/Pages/Collection/collection.html" class="btn-secondary-outline">Shop Oval Engagement Rings</a>
+              </div>
+            </article>
+
+            <!-- Right Column: 3 Sequential Rotation Images -->
+            <div class="article-side-gallery">
+              <div class="aspect-square media-frame rounded-lg">
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Bow-tie_in_elongated_diamond_shapes_image.jpg?v=1796215102"
+                  alt="Elongated oval diamond viewed straight face-up"
+                />
+              </div>
+              <div class="aspect-square media-frame rounded-lg">
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Bow-tie_in_elongated_diamond_shapes_image_1.jpg?v=1796215101"
+                  alt="Elongated oval diamond tilted slightly"
+                />
+              </div>
+              <div class="aspect-square media-frame rounded-lg">
+                <img
+                  src="https://cdn.shopify.com/s/files/1/0620/9657/2476/files/Bow-tie_in_elongated_diamond_shapes_image_2.jpg?v=1796215102"
+                  alt="Elongated oval diamond tilted further showing brilliance"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: LIGHTWORKS — CLAIM DISCIPLINE -->
+      <section aria-labelledby="lightworks-discipline-heading" class="section-stone border-top-sand">
+        <div class="container lightworks-grid">
+          <div class="prose-block">
+            <h2 id="lightworks-discipline-heading" class="headline-md">Lightworks — claim discipline</h2>
+            <p class="body-sm muted-text">
+              The supplier banner supplied for this product carries absolute claims: proven brightest, minimal to no bow-tie, noticeably larger, brighter and whiter, and perfect polish and perfect symmetry always.
+            </p>
+            <p class="body-sm muted-text">
+              Republishing those puts the claim in Zaidi's name rather than the supplier's. The Lightworks guides therefore explain what the cut is optimized for and show the actual stone, without repeating category-wide superlatives.
+            </p>
+            <p class="body-sm muted-text">
+              TBC — Written supplier confirmation is needed of which claims are substantiated, what evidence backs each one, and which data fields arrive per stone.
+            </p>
+          </div>
+
+          <figure class="lightworks-figure">
+            <div class="lightworks-diagram-card">
+              <span class="diagram-heading">The Lightworks Diamond</span>
+              <div class="diagram-three-col">
+                <div class="diagram-notes-right">
+                  <span>Consistent ideal ratio</span>
+                  <span>Exceptional light performance</span>
+                </div>
+                <div class="aspect-square">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrBDIupLQdGu7VN73qoWCj8i56xItrrT1fPr1ZchRbiIlgqrz5XK3K8FG_pUQ9QYCMsF6WvnHW9u3ZceMfOhxKbu4EGB1VlD4ULPl6oGqT-ummK-ZRRNPfHK3HuvXb3AS4LLXljY2SqS6V983w8kKR6csPD7ePDWsQMkC4ndVDOQDFnpccjcpOufCTRyEdIaIwT8OSo_UAfsOH9jqHyZqVOtIkwQRqLQik4lXBnV2PpyHZvek8clGWMf1fz3suE"
+                    alt="Supplier asset diagram of the Lightworks oval diamond"
+                  />
+                </div>
+                <div class="diagram-notes-left">
+                  <span>Cut from transparent lab-grown seed</span>
+                  <span>Strict QC after cutting</span>
+                </div>
+              </div>
+            </div>
+            <figcaption class="body-sm muted-text">
+              Supplier asset as received. A source of product facts, not usable as customer-facing copy in its current form.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- SECTION 5: DIRECTORY INDEX -->
+      <section aria-label="Learn Directory Index" class="section-beige border-top-sand">
+        <div class="container directory-grid">
+          <div class="directory-col">
+            <h3 class="title-lg directory-heading">Engagement &amp; wedding</h3>
+            <ul class="directory-list">
+              <li><a href="#section-start-heading"><span>Not sure where to start?</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#ring-styles"><span>Ring styles, explained</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#ring-size"><span>Finding a ring size</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#matching-band"><span>Matching a band to a ring</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#gold-platinum"><span>Gold versus platinum</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#custom-or-builder"><span>Zaidi Custom or the Ring Builder?</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+            </ul>
+          </div>
+
+          <div class="directory-col">
+            <h3 class="title-lg directory-heading">Jewelry &amp; gemstones</h3>
+            <ul class="directory-list">
+              <li><a href="#birthstones"><span>Birthstones by month</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#colored-gemstones"><span>Colored gemstones</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#bracelet-sizing"><span>Bracelet and necklace sizing</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#earring-styles"><span>Earring styles</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+            </ul>
+          </div>
+
+          <div class="directory-col">
+            <h3 class="title-lg directory-heading">Ownership &amp; care</h3>
+            <ul class="directory-list">
+              <li><a href="#warranty"><span>Warranty, care and insurance</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#insure-ring"><span>When to insure a ring</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#appraisals"><span>How often to have jewelry appraised</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+              <li><a href="#everyday-care"><span>Everyday care</span><span class="material-symbols-outlined">chevron_right</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Shared Component Loader -->
+  <script src="../../router.js"></script>
+
+  <!-- Learn Page Interactivity -->
+  <script src="learn.js"></script>
+</body>
+</html>

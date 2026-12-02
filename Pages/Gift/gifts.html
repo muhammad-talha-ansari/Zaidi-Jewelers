@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gifts · Zaidi Jewelers — Haute Joaillerie</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Shared Header & Footer CSS -->
+  <link rel="stylesheet" href="../../Header/Header.css" />
+  <link rel="stylesheet" href="../../Footer/Footer.css" />
+
+  <!-- Gifts Page Custom CSS -->
+  <link rel="stylesheet" href="gifts.css" />
+</head>
+<body>
+  <!-- Header Placeholder (Loaded via router.js) -->
+  <div id="header-placeholder"></div>
+
+  <main class="gifts-main">
+    <!-- 1. HERO BANNER SECTION -->
+    <section class="hero-section">
+      <div class="hero-bg" style="background-image: url('/Assets/Zaidi\ Jewellers\ Gift\ Hero\ Cover\ Banner\ image.jpg');"></div>
+      <div class="hero-scrim-bottom"></div>
+      <div class="hero-scrim-left"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow-gold">Bespoke Gifting · Haute Joaillerie</span>
+        <h1 class="hero-title">Gifts</h1>
+        <p class="hero-subtitle">
+          Browse, let us narrow it down, or — if they have shared their Zaidi Style Profile with you — stop guessing entirely.
+        </p>
+        <div class="hero-actions">
+          <a href="#gift-finder-module" class="btn-gold-solid">Gift Finder</a>
+          <button type="button" class="btn-glass" id="openProfileSyncBtn">
+            <span class="material-symbols-outlined">sync_saved_locally</span>
+            Use Their Shared Style Profile
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FOUR CATEGORY PATHWAYS SECTION -->
+    <section class="pathways-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow-dark-gold">Curated Pathways</span>
+            <h2 class="section-title-dark">Explore by Intention</h2>
+          </div>
+          <p class="section-desc-muted">
+            Distinct architectural avenues designed to lead you intuitively to the definitive piece without unnecessary searching.
+          </p>
+        </div>
+
+        <div class="pathways-grid">
+          <a href="#gift-finder-module" class="pathway-item">
+            <div class="pathway-avatar">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLduuURiUSFA3soK82BdTtSpjS2vgaS_YNoPSFWIsc8um9wAQNroj_CAwIvtn9SvcD949zFP4t8kRz6KPa-ERrHsG2e4xSkYMkqkyjQRSKmY7Njoi_jDXr1sRxSNKHBYqudb7nCZWCqQrgjf0GGzmlUuYyudlA-Ark1h2_y-orXegH90NAemsEPEa4MzfGd3sOcrwZG9rsNjOfq_rUq4csJ94BE4tDkumt5qoQmAJP" alt="By Recipient" />
+            </div>
+            <div class="pathway-meta">
+              <span class="pathway-step">01 / Curated</span>
+              <h3 class="pathway-title">By recipient</h3>
+              <p class="pathway-sub">For her, him, partner, or mom</p>
+            </div>
+            <span class="material-symbols-outlined pathway-arrow">arrow_forward</span>
+          </a>
+
+          <a href="#gift-finder-module" class="pathway-item">
+            <div class="pathway-avatar">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI2F0JaDn0Of4e4f3ODDjce-_eXj4X7DLRbOS3iisU6xiwpGqwwQNRX0J_SO-kslBy95q1DtSUrDvL15iHXMaelB7wWiqBRVGEj8-700_4MvgCoIFxIP74-lECc0fVORfEh0QdBjfmQlE2rGMf6mhHLgTuQqJgE7LCstCUwDhPr1bRykJ-3MRETdM5TLy9ZMe21ESXSXWXPTqZPreG14Nax3UZ4mL29-FxR-XkB22T" alt="By Occasion" />
+            </div>
+            <div class="pathway-meta">
+              <span class="pathway-step">02 / Milestones</span>
+              <h3 class="pathway-title">By occasion</h3>
+              <p class="pathway-sub">Anniversary, bridal, or gala</p>
+            </div>
+            <span class="material-symbols-outlined pathway-arrow">arrow_forward</span>
+          </a>
+
+          <a href="#gift-finder-module" class="pathway-item">
+            <div class="pathway-avatar">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2IZXpHnKC-TkXB9CI1ppj9qESgHMzU-z7NBXb-qSX383f1u133sM9_LVDC_gH-w2gOsAk3p1dVfNi2rmlQop6eWggr2VUNr59kvr4CGcZEt3lgybaarJ2BgmgYfDH8JmevdAabn-DxOcwqETU-dA2Jc0ouASLNRzPX5ye8Kr-XxnGojjW4BXvsGh73EX479g6GcILBodzK9YxiRoGB_FuG2XE3pwc-9tPNs6Z9kTf" alt="With Meaning" />
+            </div>
+            <div class="pathway-meta">
+              <span class="pathway-step">03 / Bespoke</span>
+              <h3 class="pathway-title">With meaning</h3>
+              <p class="pathway-sub">Birthstones, seals, &amp; engravings</p>
+            </div>
+            <span class="material-symbols-outlined pathway-arrow">arrow_forward</span>
+          </a>
+
+          <a href="#gift-finder-module" class="pathway-item">
+            <div class="pathway-avatar">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVpQLQcbnBrfwSlaMHrpdG9b7DSk94nArE5mZJmV-1amb_Ng0T5S8VAUqDH1CfZ6uwznxy18yqa45bQvGQ5kJXjXgmwtf7kVmcTlm5hG-Xfpvp3tJ3VlPJ9ehd5YZI2nTNKO6MPH4hFPYJmZ_p56eRvr5whdOfGqv7VTIP2mn0xtQnfPDYAE-UULXpuzSb9j5VGWXQ1V-3KVcwD57xD2JI1XvnIEiUCPFjE_dd8Xrs" alt="By Budget" />
+            </div>
+            <div class="pathway-meta">
+              <span class="pathway-step">04 / Assortment</span>
+              <h3 class="pathway-title">By budget</h3>
+              <p class="pathway-sub">Tiers structured from $350+</p>
+            </div>
+            <span class="material-symbols-outlined pathway-arrow">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GIFT GUIDES & EDITORIAL ADVISORIES -->
+    <section class="guides-section">
+      <div class="glow-orb glow-orb-top"></div>
+      <div class="glow-orb glow-orb-bottom"></div>
+
+      <div class="container relative-z">
+        <div class="section-header-split guides-header">
+          <div>
+            <div class="eyebrow-dot-row">
+              <span class="eyebrow-dark-gold">Curator's Editions · Volumes I – III</span>
+            </div>
+            <h2 class="section-title-dark">Gift guides &amp; editorial advisories</h2>
+          </div>
+          <div class="guides-header-right">
+            <p class="guides-header-note">
+              Architectural advisories and gemological guidance compiled by Zaidi master jewellers.
+            </p>
+          </div>
+        </div>
+
+        <div class="guides-grid">
+          <article class="guide-card">
+            <div>
+              <div class="guide-image-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjF2nxSjd64eTd-X5SvPzR_OmRHinLfwt54VG_g7I_eZLP1-WV6BMfDTwYuAzbJZngsDwGcgB7LYCEP1pCQxx2dqwfBATkLjLFSmkwNsRc5X72yuHaCZgR8nR3J1XRmjBFEl7CeH8lhebQZoob8rnOs_UN73vl5_-YqEdiTsFf5H3CX-PxbYgS2TWnppn5EA_Y7eIKT5-gMu-L7OTooMvCVU9tTPop3nmtkAAOkypa" alt="Diamond rings campaign portrait" />
+              </div>
+              <span class="eyebrow-dark-gold">Campaign Edit · 01</span>
+              <h3 class="guide-title">Diamond rings for her</h3>
+              <p class="guide-excerpt">
+                Curated emerald, oval, and round brilliant silhouettes paired with complimentary bespoke consultation advisories.
+              </p>
+            </div>
+            <div class="guide-footer">
+              <a href="#" class="guide-link">Read Guide <span>→</span></a>
+              <span class="guide-read-time">Zaidi Jewelers</span>
+            </div>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <div class="guide-image-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDrgCoSEwQm9h_psVrdvuph-CekPrzhqi84wtzk1TptZ7DURTcyBpVX3qGJY1CNcZX6JENBx-0T_M24qpSJRVcwihnhFBljrgdGyO4fP2HpXjwKl4vJmWJgHfiEuKweXfXIWrYLoUTb8_Fib3eBxnjcAosEz_eiXoZdOvOL2voS3Qq2keq-8kJohXuvRFdEUxVcAZp2rey3f-GMEQ6vJxVUaWrVr6Zivj_37vYO2qI" alt="Anniversary jewelry gifts" />
+              </div>
+              <span class="eyebrow-dark-gold">Traditional &amp; Modern · 02</span>
+              <h3 class="guide-title">Anniversary gifts by year</h3>
+              <p class="guide-excerpt">
+                What each milestone year traditionally honors, and what our gemologists prescribe for modern collectors.
+              </p>
+            </div>
+            <div class="guide-footer">
+              <a href="#" class="guide-link">Read Guide <span>→</span></a>
+              <span class="guide-read-time">Zaidi Jewelers</span>
+            </div>
+          </article>
+
+          <article class="guide-card">
+            <div>
+              <div class="guide-image-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwerAMe9tOiSgaAl3QExP-rkglgmbDGgTiNyLzmQCdN3HcDhDxhkRmpUL75Mav5R3aDKTHO63F8aGRGtapoUeVr3X0J16r8Q8xfpTMO8W68MRJg7G6zbEqAczf0aMzoKGfU17_v7zAa_7Xf-fj7ZFpfEGtraMn5k3J1naVOS8zOJZW0NQRvN9WsvIjZ4pcYeY8Tnpc8eR9GF-2PHZkixFFrGpgUX5HPYqHtbSpJSHG" alt="Jeweler's sizing tools and calipers" />
+              </div>
+              <span class="eyebrow-dark-gold">Sizing Secrets · 03</span>
+              <h3 class="guide-title">Buying without knowing her size</h3>
+              <p class="guide-excerpt">
+                Architectural setting strategies, adjustable band mechanics, and when each choice ensures a risk-free surprise.
+              </p>
+            </div>
+            <div class="guide-footer">
+              <a href="#" class="guide-link">Read Guide <span>→</span></a>
+              <span class="guide-read-time">Zaidi Jewelers</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BESPOKE CONCIERGE FILTER SECTION (OPEN ARCHITECTURAL LAYOUT, NO CONTAINER, NO IMAGE) -->
+    <section class="concierge-section" id="gift-finder-module">
+      <div class="concierge-ambient-top"></div>
+      <div class="concierge-ambient-bottom"></div>
+
+      <div class="concierge-inner">
+        <!-- Editorial Header -->
+        <header class="concierge-header">
+          <div class="concierge-eyebrow-pill">
+            <span class="diamond-pip"></span>
+            <span>Bespoke Concierge Selection</span>
+          </div>
+          <h2 class="concierge-title">
+            What are you comfortable spending, <em>and when do you need it?</em>
+          </h2>
+          <p class="concierge-subtitle">
+            Both considerations curate what our master jewellers present. A tight timeline may omit select custom hand-set pieces depending on studio bench lead times.
+          </p>
+        </header>
+
+        <!-- STEP 01: SELECT COMFORT ZONE -->
+        <div class="filter-block" role="radiogroup" aria-labelledby="comfort-zone-label">
+          <div class="filter-block-head">
+            <span id="comfort-zone-label" class="filter-step-label">01 · Select Comfort Zone</span>
+            <span class="filter-step-note">All tiers include bespoke presentation</span>
+          </div>
+
+          <div class="comfort-grid">
+            <!-- Option 1: Lower band -->
+            <button type="button" class="comfort-card" data-budget="under-1000" data-label="Lower band ($350 – $1,200)" aria-checked="false" role="radio">
+              <div class="comfort-card-top">
+                <div class="comfort-title-group">
+                  <span class="diamond-radio"><span class="diamond-core"></span></span>
+                  <span class="comfort-name">Lower band</span>
+                </div>
+                <span class="comfort-price">$350 – $1,200</span>
+              </div>
+              <p class="comfort-desc">Studs, delicate chains, micro pendants &amp; everyday fine gold essentials.</p>
+              <span class="card-gold-bar"></span>
+            </button>
+
+            <!-- Option 2: Middle band (Default Selected) -->
+            <button type="button" class="comfort-card is-selected" data-budget="1000-2500" data-label="Middle band ($1,200 – $3,500)" aria-checked="true" role="radio">
+              <div class="comfort-card-top">
+                <div class="comfort-title-group">
+                  <span class="diamond-radio"><span class="diamond-core"></span></span>
+                  <span class="comfort-name">Middle band</span>
+                </div>
+                <span class="comfort-price">$1,200 – $3,500</span>
+              </div>
+              <p class="comfort-desc">Signature milestone, anniversary &amp; celebratory diamond creations.</p>
+              <span class="card-gold-bar"></span>
+            </button>
+
+            <!-- Option 3: Upper band -->
+            <button type="button" class="comfort-card" data-budget="2500-5000" data-label="Upper band ($3,500+)" aria-checked="false" role="radio">
+              <div class="comfort-card-top">
+                <div class="comfort-title-group">
+                  <span class="diamond-radio"><span class="diamond-core"></span></span>
+                  <span class="comfort-name">Upper band</span>
+                </div>
+                <span class="comfort-price">$3,500+</span>
+              </div>
+              <p class="comfort-desc">Diamond solitaires, haute joaillerie &amp; bespoke heirloom commissions.</p>
+              <span class="card-gold-bar"></span>
+            </button>
+
+            <!-- Option 4: Undisclosed -->
+            <button type="button" class="comfort-card" data-budget="all" data-label="Undisclosed · Curated Spectrum" aria-checked="false" role="radio">
+              <div class="comfort-card-top">
+                <div class="comfort-title-group">
+                  <span class="diamond-radio"><span class="diamond-core"></span></span>
+                  <span class="comfort-name">Undisclosed</span>
+                </div>
+                <span class="comfort-price is-italic">Curated Spectrum</span>
+              </div>
+              <p class="comfort-desc">Browse an eclectic cross-collection range curated without price constraints.</p>
+              <span class="card-gold-bar"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 02: WHEN DO YOU NEED IT DELIVERED? -->
+        <div class="filter-block" role="radiogroup" aria-labelledby="delivery-label">
+          <div class="filter-block-head">
+            <span id="delivery-label" class="filter-step-label">02 · When Do You Need It Delivered?</span>
+            <span class="filter-step-note">Complimentary insured express transit</span>
+          </div>
+
+          <div class="delivery-grid">
+            <!-- Delivery 1 -->
+            <button type="button" class="delivery-card is-selected" data-timeline="this-week" data-label="This Week (Ready to Ship)" aria-checked="true" role="radio">
+              <div class="delivery-card-header">
+                <span class="delivery-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="delivery-badge">Express</span>
+              </div>
+              <span class="delivery-title">This Week</span>
+              <span class="delivery-sub">Ready to ship · Vault inventory</span>
+              <span class="card-gold-bar"></span>
+            </button>
+
+            <!-- Delivery 2 -->
+            <button type="button" class="delivery-card" data-timeline="within-month" data-label="Within a Month" aria-checked="false" role="radio">
+              <div class="delivery-card-header">
+                <span class="delivery-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="delivery-badge">Atelier</span>
+              </div>
+              <span class="delivery-title">Within a Month</span>
+              <span class="delivery-sub">Includes sizing &amp; custom engraving</span>
+              <span class="card-gold-bar"></span>
+            </button>
+
+            <!-- Delivery 3 -->
+            <button type="button" class="delivery-card" data-timeline="no-rush" data-label="No Rush / Exploring" aria-checked="false" role="radio">
+              <div class="delivery-card-header">
+                <span class="delivery-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="delivery-badge">Bespoke</span>
+              </div>
+              <span class="delivery-title">No Rush / Exploring</span>
+              <span class="delivery-sub">Full collection &amp; custom sourcing</span>
+              <span class="card-gold-bar"></span>
+            </button>
+
+            <!-- Delivery 4 -->
+            <button type="button" class="delivery-card" data-timeline="specific-date" data-label="A Specific Date" aria-checked="false" role="radio">
+              <div class="delivery-card-header">
+                <span class="delivery-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="3" y="4" width="18" height="17" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="delivery-badge">Scheduled</span>
+              </div>
+              <span class="delivery-title">A Specific Date</span>
+              <span class="delivery-sub" id="specificDateSubtext">Target anniversary or milestone</span>
+              <span class="card-gold-bar"></span>
+            </button>
+          </div>
+
+          <!-- Inline Specific Date Drawer -->
+          <div class="specific-date-drawer" id="specificDateDrawer" hidden>
+            <label for="occasionDateInput" class="date-drawer-label">Target Occasion Date</label>
+            <input type="date" id="occasionDateInput" class="date-drawer-input" />
+            <span class="date-drawer-hint">Guaranteed insured courier arrival 48 hours prior.</span>
+          </div>
+        </div>
+
+        <!-- CONTINUE TO RESULTS ACTION BAR -->
+        <div class="concierge-action-footer">
+          <div class="selection-summary" id="conciergeSelectionSummary">
+            Selected: <strong>Middle band ($1,200 – $3,500)</strong> · <strong>This Week (Ready to Ship)</strong>
+          </div>
+
+          <button type="button" class="btn-continue-results" id="continueResultsBtn">
+            <span>Continue to Results</span>
+            <span class="btn-arrow-circle">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DYNAMIC FILTERED RESULTS SECTION -->
+    <section class="results-section" id="curated-results-section">
+      <div class="container">
+        <div class="section-header-split results-header">
+          <div>
+            <span class="eyebrow-dark-gold">Your Results</span>
+            <h2 class="section-title-dark">A few pieces, and why each one is here</h2>
+            <p class="section-desc-muted" id="resultsRationaleText">
+              Tailored to your preference for Middle band ($1,200 – $3,500) creations with verified ready-to-ship fulfillment.
+            </p>
+          </div>
+
+          <div class="results-badge-group">
+            <span class="results-count-pill" id="resultsCountBadge">5 Curated Recommendations</span>
+            <button type="button" class="btn-reset-filters" id="resetFiltersBtn" hidden>Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- Product Cards Grid (Populated by gifts.js from products-db.js) -->
+        <div class="products-grid" id="filteredProductsGrid"></div>
+
+        <!-- Bottom Concierge Escalation Strip -->
+        <div class="escalation-bar">
+          <div class="escalation-copy">
+            <h4>None of these right?</h4>
+            <p>Tell us what is off about them and our gemologists will hand-select a refined alternate curation.</p>
+          </div>
+          <div class="escalation-actions">
+            <button type="button" class="btn-parchment" id="shuffleResultsBtn">Show Me Different Ones</button>
+            <button type="button" class="btn-dark-solid" id="askJewelerBtn">
+              <span class="material-symbols-outlined">support_agent</span>
+              <span>Ask a Zaidi Jeweler</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GIFT SERVICES & EMBOSSED LUXURY PACKAGING SECTION -->
+    <section class="services-section">
+      <div class="container services-grid">
+        <div class="services-copy">
+          <span class="eyebrow-dark-gold">Complimentary White Glove Experience</span>
+          <h2 class="section-title-dark">Gift services</h2>
+          <p class="services-lead">
+            Gift wrapping, a personalized calligraphy message, a blind gift receipt, and discreet showroom collection are all intended to be an effortless part of gifting at Zaidi.
+          </p>
+
+          <div class="services-list">
+            <div class="service-point">
+              <span class="material-symbols-outlined">verified</span>
+              <p><strong>Price-Omitted Gift Receipts:</strong> Every order arrives with insured valuation paperwork sealed separately.</p>
+            </div>
+            <div class="service-point">
+              <span class="material-symbols-outlined">mail</span>
+              <p><strong>Handwritten Atelier Card:</strong> Foil-stamped thick cotton stationery enclosed in wax-sealed envelopes.</p>
+            </div>
+            <div class="service-point">
+              <span class="material-symbols-outlined">cached</span>
+              <p><strong>Hassle-Free Exchange Window:</strong> 60-day recipient exchange policy with prepaid overnight insured transit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="packaging-card">
+          <svg class="guilloche-pattern" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="guilloche" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M0 16 L16 0 L32 16 L16 32 Z" stroke="currentColor" stroke-width="0.75" />
+                <circle cx="16" cy="16" r="8" stroke="currentColor" stroke-width="0.5" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#guilloche)" />
+          </svg>
+          <div class="packaging-frame-outer"></div>
+          <div class="packaging-frame-inner"></div>
+
+          <div class="packaging-overlay">
+            <span class="material-symbols-outlined packaging-icon">redeem</span>
+            <h3>Zaidi Packaging</h3>
+            <span class="packaging-tag">Gift Box, Ribbon &amp; Card</span>
+            <p>Every creation is housed in our signature emerald lacquer box with brass hardware and hand-tied grosgrain ribbon.</p>
+            <span class="packaging-pill">Complimentary With All Acquisitions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STYLE PROFILE SYNC MODAL -->
+  <dialog id="styleProfileModal" class="zaidi-modal">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeProfileModalBtn" aria-label="Close modal">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <span class="eyebrow-dark-gold">Zaidi Style Sync</span>
+      <h3 class="modal-title">Enter Style Profile Code</h3>
+      <p class="modal-desc">
+        If your recipient created a wishlist or private sizing profile with Zaidi, enter their 8-character unique gift key or verified email address below.
+      </p>
+      <div class="modal-form">
+        <input type="text" id="styleProfileInput" class="modal-input" placeholder="e.g. ZD-88219 or client@domain.com" />
+        <button type="button" id="syncProfileSubmitBtn" class="btn-gold-solid full-width">
+          Sync Profile &amp; Filter Results
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ATELIER BAG / QUICK ADD DRAWER -->
+  <div id="shopify-cart-drawer" class="cart-drawer-backdrop" aria-hidden="true">
+    <div class="cart-drawer-scrim" id="cartScrim"></div>
+    <aside class="cart-drawer-panel" id="drawer-panel">
+      <div class="cart-drawer-head">
+        <div class="cart-head-title">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <h3 id="cartDrawerCount">Your Atelier Bag (1)</h3>
+        </div>
+        <button type="button" id="closeCartBtn" class="cart-close-btn">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <div class="cart-shipping-banner">
+        <p><span class="material-symbols-outlined">verified</span> Complimentary Insured Courier &amp; Gift Wrap Unlocked</p>
+        <div class="shipping-bar-track"><div class="shipping-bar-fill"></div></div>
+      </div>
+
+      <div class="cart-items-list" id="drawer-items"></div>
+
+      <div class="cart-drawer-foot">
+        <div class="cart-subtotal-row">
+          <span>Estimated Subtotal</span>
+          <strong id="drawer-subtotal">$0.00</strong>
+        </div>
+        <p class="cart-tax-note">Taxes, duties &amp; insured courier computed at checkout.</p>
+        <button type="button" class="btn-dark-solid full-width">Proceed to Checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Footer Placeholder (Loaded via router.js) -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Shared Component Loader -->
+  <script src="../../router.js"></script>
+
+  <!-- Product Database & Gifts Filtering Logic -->
+  <script src="/Assets/products-db.js"></script>
+  <script src="gifts.js"></script>
+</body>
+</html>

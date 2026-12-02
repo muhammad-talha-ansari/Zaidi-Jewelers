@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom &amp; Bespoke Commissions · Zaidi Jewelers</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+  <!-- Shared Header & Footer CSS -->
+  <link rel="stylesheet" href="../../Header/Header.css" />
+  <link rel="stylesheet" href="../../Footer/Footer.css" />
+
+  <!-- Custom Page CSS -->
+  <link rel="stylesheet" href="custom.css" />
+</head>
+<body>
+  <!-- Header Placeholder (Loaded via router.js) -->
+  <div id="header-placeholder"></div>
+
+  <main class="custom-main">
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" style="background-image: linear-gradient(rgba(10, 36, 34, 0.22) 0%, rgba(10, 36, 34, 0.52) 55%, rgb(10, 36, 34) 100%), url('/Assets/Custom\ Page.jfif');">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Bring us the idea. We will draw it before anything is made.
+          </h1>
+          <p class="hero-subtitle">
+            A photograph, a screenshot, a sketch, or a piece that belonged to someone.
+          </p>
+          <div class="hero-actions">
+            <a href="#idea-showcase-section" class="btn-gold">SHARE YOUR INSPIRATION</a>
+            <a href="#commission-inquiry" class="btn-emerald-outline">BOOK A CONSULTATION</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HOW IT WORKS: 6-STEP ATELIER PROCESS -->
+    <section class="methodology-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow-gold-dark">The Atelier Methodology</span>
+            <h2 class="section-title-dark">How it works</h2>
+          </div>
+          <p class="section-desc-muted">
+            Six unhurried, collaborative milestones ensuring absolute fidelity between your imagination and the final heirloom.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div>
+              <div class="step-card-top">
+                <h3>Your idea</h3>
+                <span class="step-icon-badge"><span class="material-symbols-outlined">lightbulb</span></span>
+              </div>
+              <p>Bring reference photos, sketches, or a cherished heirloom. No formal brief required.</p>
+            </div>
+            <span class="step-tag">Intake Phase</span>
+          </article>
+
+          <article class="step-card">
+            <div>
+              <div class="step-card-top">
+                <h3>A conversation</h3>
+                <span class="step-icon-badge"><span class="material-symbols-outlined">forum</span></span>
+              </div>
+              <p>In our salons or via private encrypted video to explore stones, proportions, and milestones.</p>
+            </div>
+            <span class="step-tag">Discovery &amp; Scoping</span>
+          </article>
+
+          <article class="step-card">
+            <div>
+              <div class="step-card-top">
+                <h3>The drawing</h3>
+                <span class="step-icon-badge"><span class="material-symbols-outlined">draw</span></span>
+              </div>
+              <p>Gouache renderings and interactive 3D turntables inspectable from every facet before crafting.</p>
+            </div>
+            <span class="step-tag">CAD &amp; Gouache Study</span>
+          </article>
+
+          <article class="step-card">
+            <div>
+              <div class="step-card-top">
+                <h3>Your review</h3>
+                <span class="step-icon-badge"><span class="material-symbols-outlined">rate_review</span></span>
+              </div>
+              <p>Evaluate stone seating and exact contours. Production begins only upon your signed authorization.</p>
+            </div>
+            <span class="step-tag">Client Authorization</span>
+          </article>
+
+          <article class="step-card">
+            <div>
+              <div class="step-card-top">
+                <h3>Crafted for you</h3>
+                <span class="step-icon-badge"><span class="material-symbols-outlined">diamond</span></span>
+              </div>
+              <p>Hand-fabricated by master jewelers with stereomicroscopic pavé setting and triple gem testing.</p>
+            </div>
+            <span class="step-tag">Atelier Production</span>
+          </article>
+
+          <article class="step-card">
+            <div>
+              <div class="step-card-top">
+                <h3>Handed over</h3>
+                <span class="step-icon-badge"><span class="material-symbols-outlined">redeem</span></span>
+              </div>
+              <p>Delivered in our signature salon reveal box or presented privately with archival dossier.</p>
+            </div>
+            <span class="step-tag">The Salon Unveiling</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE 3-COLUMN IDEA SUBMISSION & MULTI-STEP FORM SECTION -->
+    <section class="showcase-section" id="idea-showcase-section">
+      <div class="container showcase-inner">
+        <p class="prototype-notice">
+          BESPOKE ATELIER INTAKE — SHARE YOUR INSPIRATION FOR A CUSTOM GOUACHE &amp; CAD STUDY
+        </p>
+
+        <h2 class="showcase-title">Idea, drawing, finished piece</h2>
+
+        <p class="showcase-subtitle">
+          Upload your primary inspiration, a secondary angle or sketch, and your design instructions. Once reviewed, our master jewelers will prepare your bespoke blueprint.
+        </p>
+
+        <!-- DYNAMIC STEPPER PROGRESS BAR -->
+        <div class="stepper-wrapper" aria-label="Commission progress">
+          <div class="stepper-track-bg"></div>
+          <div class="stepper-track-fill" id="stepperProgressFill"></div>
+
+          <div class="stepper-nodes">
+            <div class="stepper-node is-active" id="stepNode1">
+              <span class="node-dot"></span>
+              <span class="node-caption">01 · Design Brief</span>
+            </div>
+            <div class="stepper-node" id="stepNode2">
+              <span class="node-dot"></span>
+              <span class="node-caption">02 · Client Details</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 1 VIEW: 2 SINGLE-IMAGE UPLOADERS + DESIGN INSTRUCTIONS -->
+        <div id="customStepOneView" class="step-view is-visible">
+          <div class="three-col-grid">
+            <!-- COLUMN 1: SINGLE JPG/PNG UPLOADER 1 -->
+            <div class="upload-column">
+              <div class="col-head-row">
+                <h3 class="col-label">ONE – INSPIRATION OR SKETCH <span class="req-star">*</span></h3>
+                <span class="format-hint">JPG / PNG ONLY</span>
+              </div>
+
+              <div class="dropzone-box" id="dropzone1" data-slot="1" tabindex="0" role="button" aria-label="Upload primary inspiration image in JPG or PNG format">
+                <input type="file" id="fileInput1" accept=".jpg,.jpeg,.png,image/jpeg,image/png" hidden />
+
+                <!-- Empty State -->
+                <div class="dropzone-empty" id="emptyState1">
+                  <span class="material-symbols-outlined dropzone-icon">add_photo_alternate</span>
+                  <span class="dropzone-req-title">PHOTOGRAPHY REQUIRED</span>
+                  <p class="dropzone-desc">
+                    CLIENT INSPIRATION – THE ORIGINAL PIECE, SKETCHES OR REFERENCE IMAGES
+                  </p>
+                  <button type="button" class="btn-browse" data-trigger="fileInput1">
+                    Browse File
+                  </button>
+                  <span class="dropzone-subhint">Single JPG or PNG file · Max 10MB</span>
+                </div>
+
+                <!-- Preview State (Single Image) -->
+                <div class="dropzone-preview" id="previewState1" hidden>
+                  <img id="previewImg1" src="" alt="Primary inspiration preview" />
+                  <div class="preview-overlay">
+                    <span class="preview-filename" id="previewName1">image.jpg</span>
+                    <div class="preview-actions">
+                      <button type="button" class="btn-mini" data-trigger="fileInput1">Replace</button>
+                      <button type="button" class="btn-mini btn-mini-danger" data-remove="1">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="field-error-msg" id="errorSlot1" role="alert"></p>
+            </div>
+
+            <!-- COLUMN 2: SINGLE JPG/PNG UPLOADER 2 -->
+            <div class="upload-column">
+              <div class="col-head-row">
+                <h3 class="col-label">TWO – ADDITIONAL ANGLE OR CAD <span class="req-star">*</span></h3>
+                <span class="format-hint">JPG / PNG ONLY</span>
+              </div>
+
+              <div class="dropzone-box" id="dropzone2" data-slot="2" tabindex="0" role="button" aria-label="Upload secondary angle image in JPG or PNG format">
+                <input type="file" id="fileInput2" accept=".jpg,.jpeg,.png,image/jpeg,image/png" hidden />
+
+                <!-- Empty State -->
+                <div class="dropzone-empty" id="emptyState2">
+                  <span class="material-symbols-outlined dropzone-icon">add_photo_alternate</span>
+                  <span class="dropzone-req-title">PHOTOGRAPHY REQUIRED</span>
+                  <p class="dropzone-desc">
+                    ADDITIONAL PERSPECTIVE – SIDE PROFILE, SETTING DETAIL OR STONE REFERENCE
+                  </p>
+                  <button type="button" class="btn-browse" data-trigger="fileInput2">
+                    Browse File
+                  </button>
+                  <span class="dropzone-subhint">Single JPG or PNG file · Max 10MB</span>
+                </div>
+
+                <!-- Preview State (Single Image) -->
+                <div class="dropzone-preview" id="previewState2" hidden>
+                  <img id="previewImg2" src="" alt="Secondary inspiration preview" />
+                  <div class="preview-overlay">
+                    <span class="preview-filename" id="previewName2">angle.png</span>
+                    <div class="preview-actions">
+                      <button type="button" class="btn-mini" data-trigger="fileInput2">Replace</button>
+                      <button type="button" class="btn-mini btn-mini-danger" data-remove="2">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="field-error-msg" id="errorSlot2" role="alert"></p>
+            </div>
+
+            <!-- COLUMN 3: REQUIRED DESIGN INSTRUCTIONS -->
+            <div class="upload-column">
+              <div class="col-head-row">
+                <h3 class="col-label">THREE – DESIGN INSTRUCTIONS <span class="req-star">*</span></h3>
+                <span class="format-hint">REQUIRED</span>
+              </div>
+
+              <div class="instructions-box" id="instructionsBoxWrap">
+                <textarea
+                  id="designInstructionsInput"
+                  class="instructions-textarea"
+                  placeholder="Share preferred metal (18K Gold, Platinum), stone cut, ring size, or custom details..."
+                  required
+                ></textarea>
+                <div class="instructions-footer">
+                  <span id="charCountLabel">0 characters</span>
+                  <span>Confidential Atelier Brief</span>
+                </div>
+              </div>
+              <p class="field-error-msg" id="errorInstructions" role="alert"></p>
+            </div>
+          </div>
+
+          <!-- NEXT BUTTON -->
+          <div class="step-action-center">
+            <button type="button" id="nextToDetailsBtn" class="btn-gold-lg">
+              <span>NEXT</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2 VIEW: CLIENT CONTACT DETAILS FORM (SHOWN IN PLACE ON NEXT CLICK) -->
+        <div id="customStepTwoView" class="step-view" hidden>
+          <div class="client-form-card">
+            <div class="client-form-header">
+              <div>
+                <span class="eyebrow-gold-light">Step 02 · Finalize Your Brief</span>
+                <h3 class="client-form-title">Where should our master jeweler send your drawing?</h3>
+              </div>
+              <button type="button" id="backToStepOneBtn" class="btn-back-step">
+                <span class="material-symbols-outlined">arrow_back</span>
+                <span>Edit Uploads &amp; Notes</span>
+              </button>
+            </div>
+
+            <!-- Compact Summary Strip of Step 1 Uploads -->
+            <div class="brief-summary-strip" id="briefSummaryStrip"></div>
+
+            <form id="bespokeContactForm" class="client-details-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="clientFullName">Full Name <span class="req-star">*</span></label>
+                  <input type="text" id="clientFullName" name="fullName" placeholder="e.g. Eleanor Vance" required />
+                  <span class="field-error-msg" id="errFullName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="clientEmail">Email Address <span class="req-star">*</span></label>
+                  <input type="email" id="clientEmail" name="email" placeholder="eleanor@domain.com" required />
+                  <span class="field-error-msg" id="errEmail"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="clientPhone">Phone Number <span class="req-star">*</span></label>
+                <input type="tel" id="clientPhone" name="phone" placeholder="+1 (555) 234-5678" required />
+                <span class="field-error-msg" id="errPhone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="clientMessage">Message <span class="req-star">*</span></label>
+                <textarea id="clientMessage" name="message" rows="4" placeholder="Any target milestone date, preferred consultation method (salon or video), or additional notes..." required></textarea>
+                <span class="field-error-msg" id="errMessage"></span>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn-gold-lg">
+                  <span>SUBMIT BESPOKE REQUEST</span>
+                  <span class="material-symbols-outlined">check_circle</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- STEP 3 VIEW: SUBMISSION CONFIRMATION -->
+        <div id="customStepSuccessView" class="step-view" hidden>
+          <div class="success-card">
+            <div class="success-badge">
+              <span class="material-symbols-outlined">verified</span>
+            </div>
+            <span class="eyebrow-gold-light">Dossier Registered</span>
+            <h3 class="success-title">Your bespoke brief has been received</h3>
+            <p class="success-copy" id="successClientSummary">
+              Thank you. Both reference photographs and your design instructions have been assigned to a senior Zaidi master jeweler. Expect your initial gouache &amp; CAD consultation within 24 hours.
+            </p>
+            <button type="button" id="startAnotherBriefBtn" class="btn-emerald-outline">
+              SUBMIT ANOTHER DESIGN
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WAYS TO START: 3 PATHWAYS -->
+    <section class="pathways-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow-gold-dark">Flexible Commencements</span>
+          <h2 class="section-title-dark">Ways to start</h2>
+          <p class="section-desc-muted centered">
+            Every custom jewelry commission begins with an open door. Choose the path that reflects where you currently stand.
+          </p>
+        </div>
+
+        <div class="pathways-grid">
+          <article class="pathway-card">
+            <div>
+              <div class="pathway-img-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxaak781TuaLix32JlzOYnrBRgejp96JI-4i-ecyjgr7J64lmRqGVKNbz_XZODDezxOY__I1ZKN_tDjqnJ_mMHJc04e28Jcqp1lM6dtYg4QlSAc2zdUMyIiaFrZjz2_38rhVOmi_cLyCznLZA_ZbLpr7sAS9sesdoNAC7YA7AvGadecw6WjhLHt3jX6HQV-tR8Seo3q5R_iiMwzZSaNrgY3RwgOOPq8dhhCL9a25mL" alt="Change one of ours" />
+                <span class="option-pill">Option 01</span>
+              </div>
+              <h3>Change one of ours</h3>
+              <p>A different stone, a different metal, a hidden detail inside. Take any signature silhouette from the archive and adapt it to your taste.</p>
+            </div>
+            <a href="#idea-showcase-section" class="card-arrow-link">
+              <span>Explore Creations</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="pathway-card">
+            <div>
+              <div class="pathway-img-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuARsFPGjYZKwY7BIms6jKhEBkK878GHtHAqTeCBExC6czrXrHAnInfpSWATkFtY_jMtUPqCF7Xoj8nGE_nBUHy9cat9gjG2AyniPjjUYf6cGhUClGbTn7Qu_iIuP5ejiKeWE7QUa1tYXJQMqKy15jjtqmQkcSRqz-YEDiaDyxdFtHkdn2uAZXGQIPxbpFHl8k0KoKg0fnhMPekPtjDFJLkEeNhS33niwx6_VVB2XGSl" alt="Start from nothing" />
+                <span class="option-pill">Option 02</span>
+              </div>
+              <h3>Start from nothing</h3>
+              <p>Drawn from scratch around what you describe. Unencumbered by existing molds, sculpted around a certified stone selected exclusively for you.</p>
+            </div>
+            <a href="#idea-showcase-section" class="card-arrow-link">
+              <span>Start With A Sketch</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="pathway-card">
+            <div>
+              <div class="pathway-img-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCBGje34Jz5n51vJJ-etFCert8jYwQMcSkq7y0kjB15IqhL4ujlR2ac31nATlT_x_Fk_1JKk7ZndHQo9lC5UGtNqBWpOCYFeLLveK6ar3LFfhsrhFKddRwfDRln3Vletve9sXyNzG5yfpYjMe3K-PM2gCiLJsVrTB7sM3RfFwSH_BS5qKlkj_SM3lRay-aHsCWpe6TWlir1y5xp_d1mI2vNTD1OvlrU-Pfxx4LgIwB" alt="Redesign something inherited" />
+                <span class="option-pill">Option 03</span>
+              </div>
+              <h3>Redesign something inherited</h3>
+              <p>Reuse the stones, the metal, or both. Preserve the emotional resonance of familial ancestry inside an elevated contemporary setting.</p>
+            </div>
+            <a href="#idea-showcase-section" class="card-arrow-link">
+              <span>Inheritance Consultation</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CUSTOM PRICING & TRANSPARENCY -->
+    <section class="pricing-section">
+      <div class="container">
+        <div class="pricing-head">
+          <span class="eyebrow-gold-dark">Financial Clarity</span>
+          <h2 class="section-title-dark">Custom pricing</h2>
+          <p class="section-desc-muted">Where the money goes, so the figure in your quote is not a mystery.</p>
+        </div>
+
+        <div class="pricing-layout">
+          <div class="cost-table-card">
+            <div class="cost-table-labels">
+              <span>Cost Factor</span>
+              <span>Atelier Allocation</span>
+            </div>
+
+            <div class="cost-row">
+              <div class="cost-factor">
+                <strong>The stone</strong>
+                <span>Direct Gemological Cost</span>
+              </div>
+              <p>Usually the largest single figure. You see the exact stone, its GIA certificate, and its direct wholesale acquisition price before committing.</p>
+            </div>
+
+            <div class="cost-row">
+              <div class="cost-factor">
+                <strong>The metal</strong>
+                <span>Pure Precious Alloy</span>
+              </div>
+              <p>Weight and type. Platinum 950 costs more than 18k Fairmined gold and is notably heavier in hand, requiring specialized high-temp micro-welding.</p>
+            </div>
+
+            <div class="cost-row">
+              <div class="cost-factor">
+                <strong>Design time</strong>
+                <span>Creative Architecture</span>
+              </div>
+              <p>Drawing, gouache rendering, and revisions. Modifying one of our existing archive designs costs less than originating an entirely new form from nothing.</p>
+            </div>
+
+            <div class="cost-row">
+              <div class="cost-factor">
+                <strong>Making &amp; setting</strong>
+                <span>Artisanal Metiers</span>
+              </div>
+              <p>Precision lost-wax casting, hand-filing, and microscopic gem setting. Continuous pavé, milgrain bezels, and hidden gallery secrets take longer than a plain solitaire.</p>
+            </div>
+
+            <div class="cost-table-foot">
+              <span><span class="material-symbols-outlined">lock</span> Fixed quote guaranteed post-CAD approval</span>
+              <span>Zero unexpected billing surprises</span>
+            </div>
+          </div>
+
+          <aside class="pricing-callout-col">
+            <div class="economics-card">
+              <span class="eyebrow-gold-dark">Commission Economics</span>
+              <h3>How custom pricing works</h3>
+              <p>Custom pricing depends on the stone, metal, design complexity, and labor. Depending on the project, it may fall above or below a comparable ready-made piece in our vitrines.</p>
+              <p>Before production begins, Zaidi Jewelers confirms the comprehensive design blueprint, guaranteed binding quote, and milestone delivery dates with you.</p>
+              <div class="provenance-box">
+                <div class="prov-title">
+                  <span class="material-symbols-outlined">verified</span>
+                  <span>Provenance Guarantee</span>
+                </div>
+                <p>Every bespoke creation ships with complete gemological laboratory certification, hallmark registry, and insurance appraisal paperwork.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PRIVATE ATELIER CONSULTATION STRIP -->
+    <section class="concierge-strip-section" id="commission-inquiry">
+      <div class="container">
+        <div class="concierge-card">
+          <div class="concierge-info">
+            <span class="eyebrow-gold-dark">Private Atelier Booking</span>
+            <h2 class="section-title-dark">Ready to begin your commission?</h2>
+            <p class="section-desc-muted">
+              Share what you envision or schedule a private consultation in our salons. Encrypted video consultations are conducted worldwide.
+            </p>
+            <div class="concierge-contacts">
+              <div class="contact-item">
+                <span class="contact-circle"><span class="material-symbols-outlined">call</span></span>
+                <div>
+                  <span class="contact-label">Direct Concierge Telephone</span>
+                  <strong>+1 (212) 555-0194</strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-circle"><span class="material-symbols-outlined">chat</span></span>
+                <div>
+                  <span class="contact-label">Encrypted Messaging</span>
+                  <strong>WhatsApp / Signal Direct Line</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="concierge-cta-box">
+            <h3>Prefer uploading sketches first?</h3>
+            <p>Use our interactive 3-stage inspiration uploader above to attach your reference images and receive a custom CAD drawing.</p>
+            <a href="#idea-showcase-section" class="btn-gold-lg full-width">
+              <span>GO TO INSPIRATION UPLOADER</span>
+              <span class="material-symbols-outlined">north</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Shared Component Loader -->
+  <script src="../../router.js"></script>
+
+  <!-- Custom Page Interactivity & Upload Logic -->
+  <script src="custom.js"></script>
+</body>
+</html>
