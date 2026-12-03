@@ -327,6 +327,120 @@ document.addEventListener("DOMContentLoaded", () => {
     setProgressStage(1);
   });
 
+
+  /* --------------------------------------------------------------------------
+     PRODUCT PAGE CUSTOMIZATION PAYLOAD HANDLER (sessionStorage -> Slot 1 & Notes)
+     -------------------------------------------------------------------------- */
+  function hydrateFromProductCustomize() {
+    let rawData = null;
+    try {
+      rawData = sessionStorage.getItem("zaidiCustomizeDesignData");
+    } catch (err) {
+      return;
+    }
+    if (!rawData) return;
+
+    let payload = null;
+    try {
+      payload = JSON.parse(rawData);
+    } catch (err) {
+      return;
+    }
+
+    if (!payload || payload.source !== "product-page") return;
+
+    const v = payload.variations || {};
+    const lines = [
+      `Base Design: ${payload.title || "Selected Piece"}${payload.price ? ` (${payload.price})` : ""}`,
+      `Metal: ${v.metal || "-"}`,
+      `Diamond Type: ${v.diamondType || "-"}`,
+      `Lab-Grown Type: ${v.labGrownType || "-"}`,
+      `Center Stone: ${v.centerStone || "-"}`,
+      `Ring Size: ${v.ringSize || "-"}`
+    ];
+    const formattedBrief = lines.join("\n");
+
+    if (instructionsInput) {
+      instructionsInput.value = formattedBrief;
+      instructionsInput.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+
+    if (payload.imageUrl) {
+      const cleanUrl = payload.imageUrl.trim();
+      const previewImg1 = document.getElementById("previewImg1");
+      const previewName1 = document.getElementById("previewName1");
+      const emptyState1 = document.getElementById("emptyState1");
+      const previewState1 = document.getElementById("previewState1");
+      const dropzone1 = document.getElementById("dropzone1");
+      const errorSlot1 = document.getElementById("errorSlot1");
+
+      const fileNameFromUrl = (() => {
+        try {
+          const parsed = new URL(cleanUrl, window.location.origin);
+          const lastSeg = parsed.pathname.split("/").pop();
+          return lastSeg ? decodeURIComponent(lastSeg) : "product-reference.jpg";
+        } catch (e) {
+          return "product-reference.jpg";
+        }
+      })();
+
+      uploadedFiles[1] = {
+        file: null,
+        dataUrl: cleanUrl,
+        name: fileNameFromUrl,
+        isExternalUrl: true
+      };
+
+      if (previewImg1) previewImg1.src = cleanUrl;
+      if (previewName1) previewName1.textContent = fileNameFromUrl;
+      if (emptyState1) emptyState1.hidden = true;
+      if (previewState1) previewState1.hidden = false;
+      if (dropzone1) dropzone1.classList.remove("has-error");
+      if (errorSlot1) errorSlot1.textContent = "";
+
+      fetch(cleanUrl, { mode: "cors" })
+        .then((res) => (res.ok ? res.blob() : Promise.reject(new Error("CORS/Fetch blocked"))))
+        .then((blob) => {
+          const ext = blob.type.includes("png") ? "png" : "jpg";
+          const safeName = fileNameFromUrl.match(/\.(jpe?g|png)$/i)
+            ? fileNameFromUrl
+            : `product-reference.${ext}`;
+          const fileObj = new File([blob], safeName, {
+            type: blob.type || (ext === "png" ? "image/png" : "image/jpeg")
+          });
+
+          uploadedFiles[1] = {
+            file: fileObj,
+            dataUrl: cleanUrl,
+            name: safeName,
+            isExternalUrl: false
+          };
+
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            if (uploadedFiles[1] && uploadedFiles[1].name === safeName) {
+              uploadedFiles[1].dataUrl = ev.target.result;
+              if (previewImg1) previewImg1.src = ev.target.result;
+            }
+          };
+          reader.readAsDataURL(blob);
+        })
+        .catch(() => {
+          // Keep direct image URL preview & dataUrl fallback if CORS restricts blob fetch
+        });
+    }
+
+    try {
+      sessionStorage.removeItem("zaidiCustomizeDesignData");
+    } catch (err) {}
+
+    if (showcaseSection) {
+      showcaseSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  hydrateFromProductCustomize();
+
   // Initialize progress bar at Step 1
   setProgressStage(1);
 });
