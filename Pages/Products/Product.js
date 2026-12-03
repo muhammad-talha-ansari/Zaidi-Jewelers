@@ -210,4 +210,49 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+
+    /* ==========================================
+       6. CUSTOMIZE THIS DESIGN -> CUSTOM PAGE BRIDGE
+       ========================================== */
+    const customizeBtn = document.querySelector('.btn-customize');
+    if (customizeBtn) {
+        customizeBtn.addEventListener('click', function () {
+            const titleEl = document.querySelector('.product-title');
+            const priceEl = document.getElementById('productPrice');
+            const mainImgEl = document.getElementById('mainImg');
+
+            const activeMetal = document.querySelector('#metalSwatches .swatch.active');
+            const activeDiamond = document.querySelector('#diamondTypeGroup .btn-option.active');
+            const activeLabGrown = document.querySelector('#labGrownTypeGroup .btn-option.active');
+            const activeCenter = document.querySelector('#centerStoneGroup .btn-option.active');
+            const activeSize = document.querySelector('#ringSizeGroup .btn-option.active');
+
+            const isLabGrown = activeDiamond && activeDiamond.dataset.name === 'Lab-grown';
+
+            const payload = {
+                source: 'product-page',
+                productId: productId || 'default',
+                title: titleEl ? titleEl.textContent.trim() : 'Pear Halo Engagement Ring',
+                price: priceEl ? priceEl.textContent.trim() : '',
+                imageUrl: mainImgEl ? (mainImgEl.currentSrc || mainImgEl.src || '') : '',
+                variations: {
+                    metal: activeMetal ? activeMetal.dataset.name : (document.getElementById('metalName')?.textContent.trim() || ''),
+                    diamondType: activeDiamond ? activeDiamond.dataset.name : (document.getElementById('diamondTypeName')?.textContent.trim() || ''),
+                    labGrownType: isLabGrown && activeLabGrown ? activeLabGrown.dataset.name : 'N/A',
+                    centerStone: activeCenter ? activeCenter.dataset.name : (document.getElementById('centerStoneName')?.textContent.trim() || ''),
+                    ringSize: activeSize ? activeSize.dataset.name : (document.getElementById('ringSizeName')?.textContent.trim() || '')
+                },
+                timestamp: Date.now()
+            };
+
+            try {
+                sessionStorage.setItem('zaidiCustomizeDesignData', JSON.stringify(payload));
+            } catch (err) {
+                console.warn('Could not save customization payload to sessionStorage:', err);
+            }
+
+            window.location.href = '../Custom/custom.html?from=product#idea-showcase-section';
+        });
+    }
+
 });
